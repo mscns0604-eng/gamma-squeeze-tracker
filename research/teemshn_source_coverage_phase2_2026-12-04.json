@@ -1,0 +1,577 @@
+{
+  "kind": "source_probe_observed_not_performance",
+  "retrieved_date_kst": "2026-12-04",
+  "data_window": "2022-12-01~2025-12-31 VIX; 2024-01-01~2025-12-31 SI; 3 fixed option sample dates",
+  "vix": [
+    {
+      "name": "VIX",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "http_status": 200,
+      "fields": [
+        "DATE",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE"
+      ],
+      "first": "2022-12-01",
+      "last": "2025-12-31",
+      "annual": {
+        "2023": 257,
+        "2024": 259,
+        "2025": 258
+      },
+      "pre2026_sha256": "e1e13c535e36bb6edb7f34b9f9fdf671e0dd8c1a10910656595ad6d5321fb01d",
+      "dates_count": 795
+    },
+    {
+      "name": "VIX9D",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
+      "http_status": 200,
+      "fields": [
+        "DATE",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE"
+      ],
+      "first": "2022-12-01",
+      "last": "2025-12-31",
+      "annual": {
+        "2023": 250,
+        "2024": 252,
+        "2025": 250
+      },
+      "pre2026_sha256": "85d861975cd9c5e91829755bb3841393c2694d57f9826f0c828b15aafdeb22b0",
+      "dates_count": 773
+    },
+    {
+      "name": "VIX3M",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "http_status": 200,
+      "fields": [
+        "DATE",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE"
+      ],
+      "first": "2022-12-01",
+      "last": "2025-12-31",
+      "annual": {
+        "2023": 250,
+        "2024": 252,
+        "2025": 250
+      },
+      "pre2026_sha256": "05cabd2ab4f54efdd9510d3238f924d95d7469833a76c5bce4ce116e4b496a61",
+      "dates_count": 773
+    }
+  ],
+  "finra": {
+    "url": "https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
+    "actual_rows": 336,
+    "schedule_matches": 47,
+    "publication_confirmation": "scheduled_calendar_only_not_actual; 16:40 ET published by according to FINRA docs",
+    "symbols": [
+      {
+        "symbol": "AAPL",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "NNM"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [
+          "2024-04-30",
+          "2025-01-15"
+        ],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "99688e2466bac1ce8a893e643fb42123af2ab6e4331dec771bb3374c57de740b"
+      },
+      {
+        "symbol": "TSLA",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "NNM"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [
+          "2024-02-29",
+          "2024-04-30",
+          "2025-11-28"
+        ],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "7d1b363591ca1846ae58297a2158d5309ab4b858ca1f580548a2d4b0920e80ab"
+      },
+      {
+        "symbol": "BAC",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "NYSE"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "d966e7051fb0d2964da75a2b4bb332828edcfab78218078e89b054f6c32fe60d"
+      },
+      {
+        "symbol": "RGTI",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "SC"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "569c306e6dcf0f75ae09061229d201c36cfe81093a36b2a4b868061d2ed963be"
+      },
+      {
+        "symbol": "QUBT",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "SC"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "1d34af997c0317a6ebe7d17b7d30bfe42ae1c38a47f59408bf9bbdb775f4f828"
+      },
+      {
+        "symbol": "ACHR",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "NYSE"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "ce9e2e496ab77e851a03b85340ae7f96e0b5a325c1b17ccde183effa8f420327"
+      },
+      {
+        "symbol": "SMR",
+        "status": 200,
+        "rows": 48,
+        "unique_dates": 48,
+        "first": "2024-01-12",
+        "last": "2025-12-31",
+        "years": {
+          "2024": 24,
+          "2025": 24
+        },
+        "market_classes": [
+          "NYSE"
+        ],
+        "si_nonnull": 48,
+        "dtc_nonnull": 48,
+        "revision_dates": [],
+        "fields": [
+          "stockSplitFlag",
+          "previousShortPositionQuantity",
+          "averageDailyVolumeQuantity",
+          "issueName",
+          "currentShortPositionQuantity",
+          "changePreviousNumber",
+          "accountingYearMonthNumber",
+          "settlementDate",
+          "marketClassCode",
+          "symbolCode",
+          "daysToCoverQuantity",
+          "issuerServicesGroupExchangeCode",
+          "revisionFlag",
+          "changePercent"
+        ],
+        "sha256": "67d3c6894e0bcf9da82c13097ce3f4913baadf2d8089265da65832a9aa5dfee2"
+      }
+    ]
+  },
+  "dolt": {
+    "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/options/master",
+    "status": "Success",
+    "sample_ticker_dates": 21,
+    "observed_ticker_dates": 9,
+    "chain_rows": 1244,
+    "valid_bid_ask_rows": 1225,
+    "same_week_contract_rows": 0,
+    "coverage": [
+      {
+        "date": "2024-06-03",
+        "act_symbol": "AAPL",
+        "chain_rows": "148",
+        "same_week_rows": "0",
+        "valid_quote_rows": "148"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "BAC",
+        "chain_rows": "138",
+        "same_week_rows": "0",
+        "valid_quote_rows": "131"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "TSLA",
+        "chain_rows": "138",
+        "same_week_rows": "0",
+        "valid_quote_rows": "138"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "AAPL",
+        "chain_rows": "130",
+        "same_week_rows": "0",
+        "valid_quote_rows": "130"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "BAC",
+        "chain_rows": "120",
+        "same_week_rows": "0",
+        "valid_quote_rows": "115"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "TSLA",
+        "chain_rows": "138",
+        "same_week_rows": "0",
+        "valid_quote_rows": "138"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "AAPL",
+        "chain_rows": "146",
+        "same_week_rows": "0",
+        "valid_quote_rows": "146"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "BAC",
+        "chain_rows": "128",
+        "same_week_rows": "0",
+        "valid_quote_rows": "121"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "TSLA",
+        "chain_rows": "158",
+        "same_week_rows": "0",
+        "valid_quote_rows": "158"
+      }
+    ],
+    "expirations": [
+      {
+        "date": "2024-06-03",
+        "act_symbol": "AAPL",
+        "expiration": "2024-06-14",
+        "chain_rows": "52"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "AAPL",
+        "expiration": "2024-06-28",
+        "chain_rows": "48"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "AAPL",
+        "expiration": "2024-07-19",
+        "chain_rows": "48"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "BAC",
+        "expiration": "2024-06-14",
+        "chain_rows": "50"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "BAC",
+        "expiration": "2024-06-28",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "BAC",
+        "expiration": "2024-07-19",
+        "chain_rows": "42"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "TSLA",
+        "expiration": "2024-06-14",
+        "chain_rows": "50"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "TSLA",
+        "expiration": "2024-06-28",
+        "chain_rows": "44"
+      },
+      {
+        "date": "2024-06-03",
+        "act_symbol": "TSLA",
+        "expiration": "2024-07-19",
+        "chain_rows": "44"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "AAPL",
+        "expiration": "2025-06-13",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "AAPL",
+        "expiration": "2025-06-27",
+        "chain_rows": "42"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "AAPL",
+        "expiration": "2025-07-18",
+        "chain_rows": "42"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "BAC",
+        "expiration": "2025-06-13",
+        "chain_rows": "44"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "BAC",
+        "expiration": "2025-07-03",
+        "chain_rows": "40"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "BAC",
+        "expiration": "2025-07-18",
+        "chain_rows": "36"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "TSLA",
+        "expiration": "2025-06-13",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "TSLA",
+        "expiration": "2025-06-27",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-06-02",
+        "act_symbol": "TSLA",
+        "expiration": "2025-07-18",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "AAPL",
+        "expiration": "2025-11-14",
+        "chain_rows": "54"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "AAPL",
+        "expiration": "2025-11-28",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "AAPL",
+        "expiration": "2025-12-19",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "BAC",
+        "expiration": "2025-11-14",
+        "chain_rows": "52"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "BAC",
+        "expiration": "2025-11-28",
+        "chain_rows": "46"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "BAC",
+        "expiration": "2025-12-19",
+        "chain_rows": "30"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "TSLA",
+        "expiration": "2025-11-14",
+        "chain_rows": "54"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "TSLA",
+        "expiration": "2025-11-28",
+        "chain_rows": "52"
+      },
+      {
+        "date": "2025-11-03",
+        "act_symbol": "TSLA",
+        "expiration": "2025-12-19",
+        "chain_rows": "52"
+      }
+    ],
+    "license": "unconfirmed; aggregates only",
+    "quote_time": "not present; no executable intraday claims",
+    "missing": [
+      "OI",
+      "volume",
+      "quote timestamps",
+      "quote size",
+      "contract multiplier"
+    ]
+  }
+}
