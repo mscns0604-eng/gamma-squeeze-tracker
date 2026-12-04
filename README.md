@@ -17,11 +17,17 @@
 
 GPT A는 설계 및 통합 책임 역할이며 GitHub 관리자 권한이나 상시 자동 실행을 의미하지 않는다. 사용자 승인 전 정식 기준으로 전환하지 않는다.
 
+## 계정별 기본 역할 인식
+
+- GitHub 연결 계정 또는 사용자가 지정한 담당자 ID가 `teemshn`이면, 별도 명시가 없는 한 **teemshn(독립 감사·레드팀, 기존 C)** 역할로 작업한다. B 역할이 아니다.
+- 작업마다 [teemshn 작업지시서 v0.2](review_prompts/review_teemshn_redteam.md), 현재 단계 및 기준 SHA를 확인한다. 다른 계정의 역할을 추측하지 않는다. 1차 독립 검토 전 B의 결과를 열람하지 않는다.
+- 역할 매핑 및 지시서는 저장소의 지속적 작업 규칙이며 상시 자동 실행이나 GitHub 관리자 권한을 부여하지 않는다.
+
 ## 문서
 
 - [분석기준서 v0.1 — 검토용 초안](standards/analysis_standard_v0.1.md)
 - [GPT B 검토 지시문](review_prompts/review_B_quant.md)
-- [teemshn 검토 지시문](review_prompts/review_teemshn_redteam.md)
+- [teemshn 작업지시서 v0.2](review_prompts/review_teemshn_redteam.md)
 
 ## 검토 절차
 
