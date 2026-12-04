@@ -10,9 +10,9 @@
 
 | 역할 | 기준서 개발 단계 | 운영 단계 |
 |---|---|---|
-| GPT A (현재 기준서 초안 작성 계정) | 설계 책임자, v0.1 작성, B·C 제안 비교 및 채택·기각 근거 기록, 개정안·시험 규격 작성 | GPT B와 동일 기준으로 배정 종목 종합 분석, 시스템·기준서 유지보수 |
+| GPT A (현재 기준서 초안 작성 계정) | 설계 책임자, v0.1 작성, B·teemshn 제안 비교 및 채택·기각 근거 기록, 개정안·시험 규격 작성 | GPT B와 동일 기준으로 배정 종목 종합 분석, 시스템·기준서 유지보수 |
 | GPT B | 시장구조·퀀트 검토 책임자: 감마스퀴즈 예측 모델, 옵션거래 점수, 보조 수급·촉매 지표 및 검증 | 배정 종목 종합 분석 |
-| GPT C | 독립 감사·레드팀 책임자: 무료 데이터 접근성, 반례, 오류·누락, 재현성 검토 | 독립 원자료 감사, 승인·수정·보류 제안 |
+| teemshn | 독립 감사·레드팀 책임자: 무료 데이터 접근성, 반례, 오류·누락, 재현성 검토 | 독립 원자료 감사, 승인·수정·보류 제안 |
 | 사용자 | 프로젝트 소유자 및 최종 승인권자 | 기준 변경·운영 승인 및 최종 판단 |
 
 GPT A는 설계 및 통합 책임 역할이며 GitHub 관리자 권한이나 상시 자동 실행을 의미하지 않는다. 사용자 승인 전 정식 기준으로 전환하지 않는다.
@@ -21,13 +21,13 @@ GPT A는 설계 및 통합 책임 역할이며 GitHub 관리자 권한이나 상
 
 - [분석기준서 v0.1 — 검토용 초안](standards/analysis_standard_v0.1.md)
 - [GPT B 검토 지시문](review_prompts/review_B_quant.md)
-- [GPT C 검토 지시문](review_prompts/review_C_redteam.md)
+- [teemshn 검토 지시문](review_prompts/review_teemshn_redteam.md)
 
 ## 검토 절차
 
-1. B·C는 각각 자신의 검토 지시문만 읽고 독립 모델을 작성한다. 공개 저장소이므로 접근 제어에 의한 블라인드는 아니며, 1차 제출 전 기준서 및 다른 검토 보고서 열람을 자제한다.
-2. 각각 `reviews/B_independent_model.md`, `reviews/C_independent_risk_model.md`에 결과를 제출한다.
-3. 두 독립 모델 제출 후 동일한 v0.1을 읽고 `reviews/B_review_v0.1.md`, `reviews/C_review_v0.1.md`에 검토 보고서를 제출한다. 원본 초안 덮어쓰기 금지.
+1. B·teemshn는 각각 자신의 검토 지시문만 읽고 독립 모델을 작성한다. 공개 저장소이므로 접근 제어에 의한 블라인드는 아니며, 1차 제출 전 기준서 및 다른 검토 보고서 열람을 자제한다.
+2. 각각 `reviews/B_independent_model.md`, `reviews/teemshn_independent_risk_model.md`에 결과를 제출한다.
+3. 두 독립 모델 제출 후 동일한 v0.1을 읽고 `reviews/B_review_v0.1.md`, `reviews/teemshn_review_v0.1.md`에 검토 보고서를 제출한다. 원본 초안 덮어쓰기 금지.
 4. A는 `decisions/decision_log.md`에 채택·기각·실험 필요 판단 및 근거를 기록하고 v0.2와 시험 규격을 작성한다.
 5. 동일 기준 시각의 사례 분석, 반례 및 데이터 가용성 시험을 수행하고 사용자가 승인한 뒤 v1.0으로 전환한다.
 
@@ -40,7 +40,7 @@ GPT A는 설계 및 통합 책임 역할이며 GitHub 관리자 권한이나 상
 
 ## GPT A — 2026-12-04 검토 기록
 
-- C의 목표 정정본을 개발 단계에서 유지한다. B·C의 2차 검토는 [동결 기준서](https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/807b66d5d41ad41225a47e9e5ded59cc8e597ece/standards/analysis_standard_v0.1.md) (SHA `807b66d5d41ad41225a47e9e5ded59cc8e597ece`) 기준이다.
+- teemshn의 목표 정정본을 개발 단계에서 유지한다. B·teemshn의 2차 검토는 [동결 기준서](https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/807b66d5d41ad41225a47e9e5ded59cc8e597ece/standards/analysis_standard_v0.1.md) (SHA `807b66d5d41ad41225a47e9e5ded59cc8e597ece`) 기준이다.
 - [A의 결정 기록](decisions/decision_log.md): 목적 정정 채택, 감마 신호와 계약별 거래 점수 분리, 미해결 사항.
 - [A의 시험 계획](tests/test_plan_v0.1.md): 합성 반례 및 동일 종목 파일럿, 예측 성과와 옵션 성과 검증.
-- B·C의 정식 독립 모델 및 2차 검토 보고서 미확인. v0.2 통합 및 v1.0 승인은 미완료. 합성 시험의 기대값은 실행 성과가 아니다.
+- B·teemshn의 정식 독립 모델 및 2차 검토 보고서 미확인. v0.2 통합 및 v1.0 승인은 미완료. 합성 시험의 기대값은 실행 성과가 아니다.
