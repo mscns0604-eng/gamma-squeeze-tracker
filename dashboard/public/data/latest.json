@@ -1,0 +1,135 @@
+{
+  "schema": "dashboard-coverage-release-v1",
+  "release_id": "coverage-2026-12-04-r1",
+  "release_seq": 1,
+  "parent_release_id": null,
+  "prepared_date_kst": "2026-12-04",
+  "published_at_utc": null,
+  "disclosure_class": "public_metadata",
+  "stage": "shared_coverage_only",
+  "rights": {
+    "status": "pending_review",
+    "cache_allowed": false,
+    "valid_until_utc": null
+  },
+  "coverage": {
+    "schema": "source-coverage-v1",
+    "source_commit": "9986afb25b1ecb0b27561f2c98c5003a874565ab",
+    "audit_date": "2026-12-04",
+    "sample_date": "2026-12-02",
+    "sample_mode": "retrospective_exploratory",
+    "source": "Market Data",
+    "scope": "0~30 DTE",
+    "rows": [
+      {
+        "ticker": "RGTI",
+        "contracts": 370,
+        "valid_quotes": 254,
+        "gamma_oi_present": 369,
+        "cohort": "mpop"
+      },
+      {
+        "ticker": "SMR",
+        "contracts": 196,
+        "valid_quotes": 128,
+        "gamma_oi_present": 195,
+        "cohort": "mpop"
+      },
+      {
+        "ticker": "BAC",
+        "contracts": 380,
+        "valid_quotes": 262,
+        "gamma_oi_present": 380,
+        "cohort": "mpop"
+      },
+      {
+        "ticker": "QUBT",
+        "contracts": 244,
+        "valid_quotes": 148,
+        "gamma_oi_present": 234,
+        "cohort": "research"
+      },
+      {
+        "ticker": "ACHR",
+        "contracts": 170,
+        "valid_quotes": 105,
+        "gamma_oi_present": 167,
+        "cohort": "research"
+      },
+      {
+        "ticker": "AAPL",
+        "contracts": 1154,
+        "valid_quotes": 843,
+        "gamma_oi_present": 1154,
+        "cohort": "mpop"
+      },
+      {
+        "ticker": "TSLA",
+        "contracts": 1970,
+        "valid_quotes": 1597,
+        "gamma_oi_present": 1967,
+        "cohort": "mpop"
+      }
+    ],
+    "totals": {
+      "contracts": 4484,
+      "valid_quotes": 3337,
+      "gamma_oi_present": 4466
+    },
+    "tradytics": {
+      "requests": 4,
+      "rows": 2524,
+      "valid_quotes": 1869,
+      "gamma_oi_present": 2064,
+      "partial": true
+    },
+    "history": {
+      "vix": {
+        "VIX": [
+          259,
+          258
+        ],
+        "VIX9D": [
+          252,
+          250
+        ],
+        "VIX3M": [
+          252,
+          250
+        ]
+      },
+      "finra": {
+        "tickers": 7,
+        "observations": 336,
+        "per_ticker": 48,
+        "publication_mapped": 47,
+        "publication_total": 48,
+        "float": "unknown"
+      },
+      "dolthub": {
+        "ticker_dates": 9,
+        "attempted": 21,
+        "rows": 1244,
+        "valid_quotes": 1225,
+        "tickers": [
+          "AAPL",
+          "BAC",
+          "TSLA"
+        ],
+        "same_week_rows": 0
+      }
+    },
+    "gate": {
+      "access": "PASS_METADATA",
+      "predictive": "HOLD",
+      "weekly_pnl": "HOLD",
+      "raw_retained": false,
+      "rights": "pending"
+    },
+    "links": {
+      "market": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/9986afb25b1ecb0b27561f2c98c5003a874565ab/research/teemshn_B_data_access_review_2026-12-04.md",
+      "history": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/9986afb25b1ecb0b27561f2c98c5003a874565ab/research/teemshn_data_handoff_phase2_2026-12-04.md",
+      "retention": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/9986afb25b1ecb0b27561f2c98c5003a874565ab/research/data_retention_and_quota_P1.md"
+    }
+  }
+}
