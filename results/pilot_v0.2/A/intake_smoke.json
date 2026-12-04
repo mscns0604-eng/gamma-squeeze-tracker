@@ -1,0 +1,181 @@
+{
+  "status": "prototype_only",
+  "run_environment": "isolated JavaScript runtime; exact functions embedded in Node CLI",
+  "mode": "synthetic",
+  "test_scope": "AF01-AF19 prototype smoke subcases, not T/WT/BT suite",
+  "passed": 19,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "AF01",
+      "description": "valid zero and net calculation",
+      "expected": "no errors",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "AF02",
+      "description": "unavailable cannot become zero",
+      "expected": "MISSING_NOT_NULL",
+      "actual": [
+        "MISSING_NOT_NULL"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF03",
+      "description": "late publication",
+      "expected": "LOOKAHEAD",
+      "actual": [
+        "LOOKAHEAD"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF04",
+      "description": "unknown timestamp",
+      "expected": "TIME_INVALID",
+      "actual": [
+        "TIME_INVALID"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF05",
+      "description": "scope mismatch",
+      "expected": "COHORT_MISMATCH",
+      "actual": [
+        "COHORT_MISMATCH"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF06",
+      "description": "duplicate observation",
+      "expected": "DUPLICATE_OR_MISSING_ID",
+      "actual": [
+        "DUPLICATE_OR_MISSING_ID"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF07",
+      "description": "synthetic rank forbidden",
+      "expected": "RANK_GATE",
+      "actual": [
+        "RANK_GATE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF08",
+      "description": "expired entry",
+      "expected": "ENTRY_TIME_GATE",
+      "actual": [
+        "ENTRY_TIME_GATE",
+        "EXIT_TIME_GATE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF09",
+      "description": "EOD 0DTE",
+      "expected": "EOD_0DTE",
+      "actual": [
+        "EOD_0DTE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF10",
+      "description": "crossed entry",
+      "expected": "INVALID_ENTRY_QUOTE",
+      "actual": [
+        "INVALID_ENTRY_QUOTE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF11",
+      "description": "cost unknown",
+      "expected": "NET_UNSUPPORTED",
+      "actual": [
+        "NET_UNSUPPORTED"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF12",
+      "description": "wrong net",
+      "expected": "NET_MISMATCH",
+      "actual": [
+        "NET_MISMATCH"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF13",
+      "description": "unknown week not zero",
+      "expected": "UNKNOWN_WEEK_NOT_NULL",
+      "actual": [
+        "UNKNOWN_WEEK_NOT_NULL"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF14",
+      "description": "overlap capital",
+      "expected": "BUDGET_EXCEEDED",
+      "actual": [
+        "BUDGET_EXCEEDED"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF15",
+      "description": "no trade vs blocked",
+      "expected": "NO_TRADE_INVALID",
+      "actual": [
+        "NO_TRADE_INVALID"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF16",
+      "description": "mixed run",
+      "expected": "MODE_MIX",
+      "actual": [
+        "MODE_MIX"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF17",
+      "description": "held-out year in validation",
+      "expected": "SPLIT_DATE",
+      "actual": [
+        "SPLIT_DATE",
+        "ENTRY_TIME_GATE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF18",
+      "description": "exit after last permitted close",
+      "expected": "EXIT_TIME_GATE",
+      "actual": [
+        "EXIT_TIME_GATE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "AF19",
+      "description": "missing input array",
+      "expected": "ARRAY_REQUIRED",
+      "actual": [
+        "ARRAY_REQUIRED"
+      ],
+      "status": "PASS"
+    }
+  ]
+}
