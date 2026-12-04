@@ -1,0 +1,31 @@
+{
+  "universe_version": "2026-12-04-partial-v1",
+  "as_of_kst": "2026-12-04",
+  "broker": "Samsung Securities",
+  "scope": "US equity option underlyings only",
+  "status": "PARTIAL_NOT_FINAL",
+  "official_approximate_count": 100,
+  "verified_public_listing_count": 22,
+  "announced_listing_count": 1,
+  "total_rows": 23,
+  "full_list_source": "POP HTS #6371 해외옵션가능종목 or mPOP 해외옵션가능종목",
+  "full_list_retrieved": false,
+  "rank_eligible": false,
+  "contract_eligibility": "unknown pending broker contract-level checks",
+  "source_urls": [
+    "https://www.samsungpop.com/ux/kor/trading/foreignOption/guide/usaOptionInfo.do",
+    "https://www.samsungpop.com/customer/guide.do?MenuSeqNo=24919&cmd=notice_view&menuNo=020306"
+  ],
+  "excluded_products": [
+    "SPXW",
+    "RUTW"
+  ],
+  "data_notes": [
+    "Public guide explicitly lists 22 examples from extended session, not complete universe.",
+    "ANT is listed in 2026-11-25 official announcement; independent current contract verification pending.",
+    "English names and sectors are normalized descriptive labels, not broker-issued classifications.",
+    "No other broker lists or exchange-listed options substituted.",
+    "Historical broker eligibility not verified; retrospective use of current constituents needs explicit survivorship-bias disclosure."
+  ],
+  "next_required": "Supply or access full HTS #6371/mPOP list; reconcile additions/delisting, verify contract availability, then freeze complete universe and allocate A/B."
+}
