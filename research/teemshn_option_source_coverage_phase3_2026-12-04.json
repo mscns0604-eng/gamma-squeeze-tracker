@@ -1,0 +1,133 @@
+{
+  "audit_date_kst": "2026-12-04",
+  "author": "teemshn",
+  "scope": "metadata only; no 2026 locked outcome or raw values read/saved; no paid access",
+  "source": "https://huggingface.co/datasets/syncster-data/historical-market-data",
+  "revision": "eff0dac55d843b3b83caec819efa213021a3e3e5",
+  "license": "other; research/education card; redistribution and original vendor entitlement unresolved",
+  "options": {
+    "file_key": "data/options/1m/{ticker}/{expiry_year}.parquet",
+    "expiry_years": [
+      2024,
+      2025
+    ],
+    "file_bytes_by_ticker": {
+      "AAPL": [
+        63981770,
+        76860039
+      ],
+      "TSLA": [
+        157101795,
+        244315852
+      ],
+      "BAC": [
+        13115316,
+        13526969
+      ],
+      "RGTI": [
+        746744,
+        20992903
+      ],
+      "SMR": [
+        1834748,
+        10595716
+      ],
+      "QUBT": [
+        980200,
+        9968297
+      ],
+      "ACHR": [
+        1574937,
+        10153026
+      ]
+    },
+    "file_count": 14,
+    "total_bytes": 625748312,
+    "coverage": "file inventory only; observation date and weekly coverage unverified",
+    "schema": [
+      "ts (UTC)",
+      "underlying",
+      "expiry",
+      "right",
+      "strike",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "missing": [
+      "bid",
+      "ask",
+      "bid_size",
+      "ask_size",
+      "quote_time",
+      "open_interest",
+      "IV",
+      "Greeks",
+      "multiplier",
+      "adjustment"
+    ]
+  },
+  "open_interest": {
+    "path": "data/other/open_interest/",
+    "file_sizes_bytes": [
+      323419,
+      329392,
+      329229,
+      377264,
+      305709,
+      399683,
+      186991
+    ],
+    "total_bytes": 2251687,
+    "global_rows_viewer_metadata": 895020,
+    "fields": [
+      "date",
+      "strike",
+      "right",
+      "open_interest",
+      "underlying",
+      "expiry"
+    ],
+    "date_semantics": "unknown; no publication timestamp or source attribution verified",
+    "pilot_coverage": null,
+    "filter_attempts": [
+      {
+        "status": 422,
+        "reason": "invalid where symbols"
+      },
+      {
+        "status": "timeout",
+        "reason": "12s read timeout after documented syntax correction"
+      }
+    ],
+    "raw_values_retained": false
+  },
+  "kaggle": [
+    {
+      "url": "https://www.kaggle.com/datasets/kylegraupe/aapl-options-data-2016-2020",
+      "http": 200,
+      "version": 4,
+      "actual_range": "2016 Q1–2023 Q1",
+      "last_updated": "2023-04-07T15:26:53.557Z",
+      "license_label": "CC0: Public Domain",
+      "bytes": 553058400
+    },
+    {
+      "url": "https://www.kaggle.com/datasets/kylegraupe/tsla-daily-eod-options-quotes-2019-2022",
+      "http": 200,
+      "version": 1,
+      "actual_range": "2019 Q1–2022 Q4",
+      "last_updated": "2023-03-14T18:14:58.1Z",
+      "license_label": "CC0: Public Domain",
+      "bytes": 952420025
+    }
+  ],
+  "gate": {
+    "historical_weekly_net_pnl": "HOLD",
+    "contract_oi": "HOLD",
+    "ohlcv_proxy": "candidate only",
+    "prospective": "preflight only, key and license pending"
+  }
+}
