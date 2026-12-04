@@ -1,0 +1,8 @@
+"ticker","name","theme","samsung_equity_option_eligibility","cohort","test_focus"
+"AAPL","Apple","control_large_tech","verified_public_listing","control","existing pilot"
+"TSLA","Tesla","control_high_volatility","verified_public_listing","control","existing pilot"
+"BAC","Bank of America","control_financial","verified_public_listing","control","existing pilot"
+"RGTI","Rigetti Computing","quantum_computing","unknown","stress_test","superconducting quantum processors"
+"QUBT","Quantum Computing Inc.","quantum_computing","unknown","stress_test","photonics and quantum computing"
+"ACHR","Archer Aviation","evtol","unknown","stress_test","electric air mobility and certification"
+"SMR","NuScale Power","small_modular_reactor","unknown","stress_test","small modular reactor development"
