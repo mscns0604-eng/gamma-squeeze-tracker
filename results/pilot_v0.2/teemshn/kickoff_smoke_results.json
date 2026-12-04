@@ -1,0 +1,72 @@
+{
+  "kind": "synthetic_smoke_only",
+  "rule_commit": "f13b7b43e0aba1fc4134251da688d8ed284a5760",
+  "results": [
+    {
+      "id": "C01_WT06_fee_break_even",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "C02_WT03_gross_gain_net_loss",
+      "expected": -4.65,
+      "actual": -4.65,
+      "status": "PASS"
+    },
+    {
+      "id": "C03_WT06_unknown_fee",
+      "expected": null,
+      "actual": null,
+      "status": "PASS"
+    },
+    {
+      "id": "C04_T05_BT02_vix_after_cutoff",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "C05_WT02_label_horizon_crosses_split",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "C06_WT04_trigger_not_fill",
+      "expected": 1.1,
+      "actual": 1.1,
+      "status": "PASS"
+    },
+    {
+      "id": "C07_WT04_crossed_quote_invalid",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "C08_WT05_no_trade_vs_missing",
+      "expected": [
+        0,
+        null
+      ],
+      "actual": [
+        0,
+        null
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C09_WT05_integer_budget",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS"
+    },
+    {
+      "id": "C10_T21_unknown_broker_group",
+      "expected": "research_only",
+      "actual": "research_only",
+      "status": "PASS"
+    }
+  ]
+}
