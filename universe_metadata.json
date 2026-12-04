@@ -1,17 +1,17 @@
 {
-  "universe_version": "2026-12-04-partial-v2",
+  "universe_version": "2026-12-04-mpop-v1",
   "as_of_kst": "2026-12-04",
   "broker": "Samsung Securities",
   "scope": "US equity option underlyings only",
-  "status": "PARTIAL_NOT_FINAL",
+  "status": "USER_SUPPLIED_LIST_COMPLETE",
   "official_approximate_count": 100,
-  "verified_public_listing_count": 92,
+  "verified_public_listing_count": 102,
   "announced_listing_count": 0,
-  "total_rows": 92,
+  "total_rows": 102,
   "full_list_source": "POP HTS #6371 해외옵션가능종목 or mPOP 해외옵션가능종목",
-  "full_list_retrieved": false,
+  "full_list_retrieved": true,
   "rank_eligible": false,
-  "contract_eligibility": "unknown pending broker contract-level checks",
+  "contract_eligibility": "Underlying listing screenshot-confirmed; individual contracts and order permissions unknown.",
   "source_urls": [
     "https://www.samsungpop.com/ux/kor/trading/foreignOption/guide/usaOptionInfo.do",
     "https://www.samsungpop.com/customer/guide.do?MenuSeqNo=24919&cmd=notice_view&menuNo=020306"
@@ -27,22 +27,39 @@
     "No other broker lists or exchange-listed options substituted.",
     "Historical broker eligibility not verified; retrospective use of current constituents needs explicit survivorship-bias disclosure.",
     "Batch 1 confirms underlying listing in user-supplied broker UI, not executable contracts. source_url is contextual official guide or prior announcement, source_scope identifies actual screenshot evidence. Prices/volumes omitted. English names/sectors are descriptive, not broker classifications.",
-    "verified_public_listing includes user-supplied broker UI listing evidence; no statement of live order eligibility."
+    "verified_public_listing includes user-supplied broker UI listing evidence; no statement of live order eligibility.",
+    "All 102 tickers in the merged list have direct user-supplied mPOP list evidence. User indicated final two images complete the list. No independent numerical total or explicit end-of-list marker is visible; full_list_retrieved denotes completion of user-supplied capture set, not independent live verification.",
+    "Sector labels for new entries are descriptive provisional research labels; no broker classifications asserted."
   ],
-  "next_required": "Ingest remaining two screenshots, check continuity and terminal list boundary, reconcile prior-only entries, verify individual contract availability, then freeze universe and allocate A/B.",
-  "mPOP_screenshot_confirmed_count": 91,
-  "prior_only_count": 1,
-  "prior_only_tickers": [
-    "HOOD"
-  ],
+  "next_required": "Use 102-ticker snapshot as common research universe; A/B allocate without duplication, C audit snapshot and contract restrictions; no live trade eligibility or final trade ranking until contract checks.",
+  "mPOP_screenshot_confirmed_count": 102,
+  "prior_only_count": 0,
+  "prior_only_tickers": [],
   "screenshot_batch1": {
     "images": 10,
     "visible_rows": 100,
     "overlap_duplicates": 9,
     "unique_tickers": 91,
-    "additional_images_expected": 2,
+    "additional_images_expected": 0,
     "list_end_verified": false,
     "sort": "popularity",
     "source": "user-supplied Samsung Securities mPOP overseas equity options eligible list, 2026-12-04"
+  },
+  "full_list_retrieved_scope": "User supplied all 12 screenshots of stock option list; terminal boundary inferred from user's statement and final screen, independent broker total not displayed.",
+  "research_universe_ready": true,
+  "screenshot_batch2": {
+    "images": 2,
+    "fully_identified_rows": 20,
+    "partial_name_only_row": "MARA on page 11, full ticker confirmed on page 12; not counted twice",
+    "unique_tickers": 12,
+    "overlap_with_batch1": 1,
+    "additional_distinct_screenshot_tickers": 11,
+    "new_universe_rows": 10,
+    "prior_only_reconciled": [
+      "HOOD"
+    ],
+    "sort": "popularity",
+    "list_end_user_reported": true,
+    "independent_total_not_displayed": true
   }
 }
