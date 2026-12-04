@@ -1,0 +1,10 @@
+test_id,expected,actual,status,evidence
+"T01","+15000/-15000 shares","15000/-15000","PASS","synthetic smoke subcase; code/smoke.js"
+"T09","-0.25 gross ROI","-0.25","PASS","synthetic smoke subcase; code/smoke.js"
+"BT-01","ADV=105 RVOL=2","105/2","PASS","synthetic smoke subcase; code/smoke.js"
+"BT-02","late=false prior=true unknown=false","false/true/false","PASS","synthetic smoke subcase; code/smoke.js"
+"BT-03","60 and null","60/null","PASS","synthetic smoke subcase; code/smoke.js"
+"BT-04","null (7<20)","null","PASS","synthetic smoke subcase; code/smoke.js"
+"BT-05","negative despite +10% spot","-0.25870646766169153","PASS","synthetic smoke subcase; code/smoke.js"
+"WT06","98/201; unknown fee->null","0.48756218905472637/null","PASS","synthetic smoke subcase; code/smoke.js"
+"WT02","cross-year=false; same-year=true","false/true","PASS","synthetic smoke subcase; code/smoke.js"

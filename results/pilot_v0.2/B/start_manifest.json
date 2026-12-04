@@ -1,0 +1,25 @@
+{
+  "role": "B",
+  "run_id": "B-pilot-v0.2-W1-start-20261204",
+  "status": "IN_PROGRESS_NOT_FROZEN",
+  "common_instruction_commit": "f13b7b43e0aba1fc4134251da688d8ed284a5760",
+  "rules_commit": "807b66d5d41ad41225a47e9e5ded59cc8e597ece",
+  "universe_commit": "e8e7a4b00531e3ddc78a0c7129e928c45da2508a",
+  "universe_version": "2026-12-04-mpop-v1",
+  "cutoff_utc": "2026-12-03T21:00:00Z",
+  "split": {
+    "development": 2024,
+    "validation": 2025,
+    "held_out": "2026-01-02–2026-11-30 C only"
+  },
+  "seed": 20261204,
+  "prior_exposure": "v0.1 and C instructions previously read; no A pilot or C evaluation results read",
+  "source_policy": "no unauthorized automatic retrieval or redistribution",
+  "missing_policy": "null no reweight",
+  "smoke_subcases": 9,
+  "smoke_subcases_passed": 9,
+  "full_36_tests_status": "not complete; smoke subcases only",
+  "historical_backtest": "not run",
+  "weekly_performance": "HOLD",
+  "common_budget": "not frozen"
+}
