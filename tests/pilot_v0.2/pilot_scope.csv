@@ -1,0 +1,8 @@
+ticker,theme,cohort,broker_underlying_status,contract_status
+AAPL,large_tech,broker_list_confirmed,mpop_list_confirmed,unknown
+TSLA,high_volatility,broker_list_confirmed,mpop_list_confirmed,unknown
+BAC,financial,broker_list_confirmed,mpop_list_confirmed,unknown
+RGTI,quantum_computing,broker_list_confirmed,mpop_list_confirmed,unknown
+QUBT,quantum_computing,research_only,not_confirmed_in_snapshot,unknown
+ACHR,evtol,research_only,not_confirmed_in_snapshot,unknown
+SMR,small_modular_reactor,broker_list_confirmed,mpop_list_confirmed,unknown
