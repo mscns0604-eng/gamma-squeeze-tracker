@@ -1,0 +1,61 @@
+{
+  "status": "PROPOSED_NOT_FROZEN",
+  "policy_id": "A-W1-baseline-draft",
+  "mode": "research_only",
+  "reference_commit": "f13b7b43e0aba1fc4134251da688d8ed284a5760",
+  "pilot_scope_commit": "e8e7a4b00531e3ddc78a0c7129e928c45da2508a",
+  "budget": {
+    "currency": "USD",
+    "initial_equity_fixture": 10000,
+    "max_open_exposure_fraction": 0.3,
+    "max_ticker_exposure_fraction": 0.1,
+    "max_contract_slot_exposure_fraction": 0.1,
+    "max_concurrent_positions": 3,
+    "integer_contracts": true,
+    "replenishment": false,
+    "carry_open_positions": true,
+    "weekly_boundary": "US exchange calendar week, last session; actual cash and open risk carried",
+    "equity_basis": "cash plus observable bid mark; missing mark => equity and drawdown unknown",
+    "sensitivity_fixture_equity": [
+      2500,
+      5000,
+      10000
+    ],
+    "note": "Arbitrary paper-test reference, not recommended capital or approved limits. C review and common freeze required."
+  },
+  "contract": {
+    "side": "long_call_only",
+    "expiry": "actual current/next weekly expiration; 3-4/5-7/8-12 calendar DTE core",
+    "strike": "ATM abs(K-S) min; first OTM K>S; deduplicate; expiry/strike/OCC tie-break",
+    "entry": "first valid observed ask in next regular session first five minutes; absent => blocked",
+    "exit_baselines": [
+      "WX-F1",
+      "WX-F2",
+      "WX-F3",
+      "WX-EXP"
+    ],
+    "exit_rule": "last valid bid within five minutes before relevant session close or earlier permitted broker deadline; predefine earlier valid terminal session when horizon crosses expiry; no bid => unresolved; no assumed exercise",
+    "costs": {
+      "commission": "unverified",
+      "slippage": "unverified",
+      "net_if_costs_unknown": null
+    },
+    "selection": "one fixed contract slot and policy per comparison arm; no post-hoc contract or policy substitution"
+  },
+  "comparability": {
+    "same_contract_candidates": true,
+    "same_policy": true,
+    "same_capital": true,
+    "same_valid_rows": true,
+    "report_full_coverage": true,
+    "independent_model_freeze": true,
+    "no_trade": "0 only when valid data and explicit decision; missing/block/unresolved => null",
+    "gamma_ablation": "matched model with and without gamma, otherwise same treatment"
+  },
+  "approval": {
+    "C_review": "pending",
+    "A_C_common_freeze": "pending",
+    "user_actual_capital": "not_requested_or_assumed",
+    "portfolio_metrics_status": "HOLD"
+  }
+}
