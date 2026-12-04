@@ -1,0 +1,2 @@
+# Raw archive prototype (synthetic only)
+Read ../design/W1_storage_decision_v0.1.md. Node.js: `node archive/test_archive_core.cjs` and `node archive/synthetic_disk_smoke.cjs`. No provider calls, actual storage permissions or persistent real data. Disk smoke uses temporary directory, gzip and SHA256. No live data, no secrets. Files outside dashboard/public. Production rights and byte-accurate ingestion/purge must be approved and implemented before use.
