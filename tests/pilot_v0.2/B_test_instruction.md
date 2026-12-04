@@ -24,3 +24,6 @@
 ## 4. 시험·제출·C 인계 (R07~08)
 - T01~21 전부, WT01~08 공통 및 BT-01 ADV/RVOL 분모, BT-02 warm-up 및 늦은 VIX/OI/SI, BT-03 P/I 결합 및 null, BT-04 7개 교차단면 정규화 차단, BT-05 현물 상승·옵션 손실, BT-06 일봉 분단위 추정 금지, BT-07 동일 표본/경보예산. PASS/FAIL/BLOCKED 실제값/기대/근거. 합성 시험과 실제 성과 구분.
 - results/pilot_v0.2/B/ 공통 제출 스키마 및 weekly 추가 파일 유지. B 추가 candidate_scoring.md, experiment_registry.json, feature_dictionary.csv, coverage_matrix.csv, B_to_C_handoff.md. B-01~08 및 B-R01~16별 실측/부분/BLOCKED, 출처·수식·코드/hash·반증 조건·실패·변경 근거. A 독립 결과 미열람 후 제출 SHA 동결. C는 공통 및 BX/WX 독립 평가, A는 비교 통합. 데이터 부재시 실제 호가 전향적 기록 계획, 최종 성과 HOLD. 사용자 운영 승인 전 실거래·가중치 변경 금지.
+
+## 5. 최근 데이터 병행 (P1)
+[전향 검증 규격](prospective_data_protocol.md) 적용. 2026-12-01~03 접근성 탐색, 12-04 이후 동결 후 미래 관측만 prospective. 7종목 동일 필드/시점/권리 확보 우선, 공개 지연 체인은 탐색 전용. 102→10→3 확대 및 인증 API 수집은 게이트 통과 후. C의 기존 잠금기간 보존. 원시 시세 공개 금지, source/coverage 메타데이터 별도. 최종 예측/순성과 HOLD 조건 유지.

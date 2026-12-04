@@ -1,0 +1,8 @@
+ticker,cohort,provider,source_url,observed_session_label,access_status,full_chain,exact_cutoff,license_status,rank_status
+AAPL,broker_list_confirmed,OptionScout,https://optionscout.ai/option-chain/aapl,2026-12-03,partial_chain_visible,not_verified,not_verified,not_verified,HOLD
+TSLA,broker_list_confirmed,OptionScout,https://optionscout.ai/option-chain/tsla,2026-12-03,partial_chain_visible,not_verified,not_verified,not_verified,HOLD
+BAC,broker_list_confirmed,OptionScout,https://optionscout.ai/option-chain/bac,conflict_2026-12-03_04,date_conflict,not_verified,not_verified,not_verified,HOLD
+RGTI,broker_list_confirmed,OptionScout,https://optionscout.ai/option-chain/rgti,2026-12-03,partial_chain_visible,not_verified,not_verified,not_verified,HOLD
+SMR,broker_list_confirmed,OptionScout,https://optionscout.ai/option-chain/smr,2026-12-03,partial_chain_visible,not_verified,not_verified,not_verified,HOLD
+QUBT,research_only,ChartExchange,https://chartexchange.com/symbol/nasdaq-qubt/optionchain/,2026-12-03_premarket_partial,alternate_partial,not_verified,not_verified,not_verified,HOLD
+ACHR,research_only,OptionScout,https://optionscout.ai/option-chain/achr,2026-12-03,partial_chain_visible,not_verified,not_verified,not_verified,HOLD
