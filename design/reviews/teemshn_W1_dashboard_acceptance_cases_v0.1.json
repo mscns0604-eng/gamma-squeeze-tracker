@@ -1,0 +1,170 @@
+{
+  "review": "C (teemshn)",
+  "target_commit": "3cdcf498a240acee7a71a6a055b05cf7992ba035",
+  "target_blob": "e6395a7de98874371fb6cbf6e20e7eefb6675809",
+  "mode": "synthetic_test_specification",
+  "executed": false,
+  "case_count": 20,
+  "cases": [
+    {
+      "id": "DE-T01",
+      "stage": "coverage",
+      "fixture": "동일 revision_id+동일 SHA 재수신",
+      "expected": "idempotent; 추가 행/새 release 없음",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T02",
+      "stage": "coverage",
+      "fixture": "동일 revision_id 다른 SHA / supersedes fork 또는 cycle",
+      "expected": "reject quarantine; 기존 유효 release 유지",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T03",
+      "stage": "coverage",
+      "fixture": "records count 음수, intersection>unique, null+reason 없음, 연구군 분모 혼합",
+      "expected": "schema/semantic rejected",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T04",
+      "stage": "coverage",
+      "fixture": "공개 승인 없는 파생 필드 또는 URL secret/비공개 경로/해시/unknown field",
+      "expected": "pre-commit deny; 공개 로그는 enum만",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T05",
+      "stage": "coverage",
+      "fixture": "권리 결정 만료/철회 후 이전 유효 snapshot fetch 실패",
+      "expected": "해당 필드 숨김/HOLD; last-good 표시 금지",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T06",
+      "stage": "coverage",
+      "fixture": "C audit old revision pass 후 B correction",
+      "expected": "새 revision pending; 이전 audit 승계 금지",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T07",
+      "stage": "coverage",
+      "fixture": "필드 하나에 major finding; 다른 source facts valid",
+      "expected": "영향받는 필드·하위 결과만 HOLD",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T08",
+      "stage": "coverage",
+      "fixture": "invalid JSON, unsupported major, older release/revision, partial deploy",
+      "expected": "reject; 권리 유효 last-good stale 또는 HOLD",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T09",
+      "stage": "coverage",
+      "fixture": "same inputs+mapper/schema deterministic mapping",
+      "expected": "same business payload hash; 외부 release receipt 별도",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T10",
+      "stage": "coverage",
+      "fixture": "source metadata 7종목 중 하나 미수집, 두 연구군",
+      "expected": "전체 예상 모집단 7 포함; missing reason, not zero, cohort separate",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T11",
+      "stage": "analysis",
+      "fixture": "OI/SI/VIX available after cutoff 또는 vintage unknown",
+      "expected": "feature HOLD; ranking not allowed",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T12",
+      "stage": "analysis",
+      "fixture": "독립 결과 동결 전 또는 C holdout outcome/metadata 공개",
+      "expected": "deny before commit even with public rights",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T13",
+      "stage": "outcome",
+      "fixture": "사후 예측 timestamp/수정 prediction/결과 precedes verified freeze",
+      "expected": "deny prospective outcome linkage",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T14",
+      "stage": "outcome",
+      "fixture": "EOD quote only 또는 quote size/allowed exit missing",
+      "expected": "MEASURED 불가; null ROI + reason",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T15",
+      "stage": "analysis",
+      "fixture": "different policy, fee, cohort, common denominator, source sync",
+      "expected": "comparison/rank HOLD",
+      "priority": "P1",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T16",
+      "stage": "coverage",
+      "fixture": "source access verified / market ROI unknown",
+      "expected": "separate badges, global VERIFIED 금지",
+      "priority": "P1",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T17",
+      "stage": "coverage",
+      "fixture": "source commit/blob/payload hash mismatch, mapping provenance invalid",
+      "expected": "reject; exact target evidence required",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T18",
+      "stage": "coverage",
+      "fixture": "deployment content hash differs from expected view",
+      "expected": "not deployed/verified; report mismatch",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T19",
+      "stage": "coverage",
+      "fixture": "valid numeric zero vs unknown/null/error",
+      "expected": "0 remains zero; null requires reason",
+      "priority": "P1",
+      "status": "PROPOSED_NOT_RUN"
+    },
+    {
+      "id": "DE-T20",
+      "stage": "coverage",
+      "fixture": "local-only/disclosure blocked object (even without prices) in public path",
+      "expected": "deny; no public placeholder with sensitive identifiers",
+      "priority": "P0",
+      "status": "PROPOSED_NOT_RUN"
+    }
+  ]
+}
