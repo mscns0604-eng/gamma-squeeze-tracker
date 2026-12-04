@@ -1,0 +1,15 @@
+# Cloudflare mobile preview v0.1.1 — initial deployment
+2026-12-04 / GPT A. Static research-only app. Source branch a/pilot-foundation-w1. No external requests, market data, private account records or secrets included. This preview has no server-side authentication, database or device sync. Do not enter account details or private records. Local storage is per browser/origin; JSON export/import transfers records manually. Manifest and SVG icon allow supported browsers to offer home-screen shortcut; installability and actual mobile layout not yet verified. No offline service worker.
+
+## One-time Cloudflare Workers setup
+1. Open https://dash.cloudflare.com/ and Workers & Pages. Create a new Worker using Connect to Git / GitHub. Select mscns0604-eng/gamma-squeeze-tracker. Grant only required repository access.
+2. Worker name: gamma-squeeze-tracker-preview (change if name is already taken, also update wrangler.jsonc). Production branch for this **preview Worker only**: a/pilot-foundation-w1. Do not connect this to an existing production Worker. Root directory: dashboard. Build command: blank. Deploy command: npx wrangler deploy. The config is dashboard/wrangler.jsonc and only dashboard/public is published. If asked for build watch paths, dashboard/**. Keep default free plan; do not enable paid services.
+3. Save and deploy. Use the actual workers.dev URL Cloudflare displays after successful deployment. For private use enable Cloudflare Access on that hostname and all preview URLs, with explicit email allowlist, before storing private data. Access is not configured by these files.
+4. Open URL in mobile Chrome/Safari, use browser menu Add to Home Screen (iOS share menu). Support varies by browser. No promise of install prompt/offline.
+5. Test select ticker, enter a research record, add watch item, export JSON, refresh, import backup. Check mobile card labels and detail navigation. Use only test/non-sensitive records until access protection.
+
+Alternative CLI: clone repository and checkout a/pilot-foundation-w1, cd dashboard, npx wrangler login, npx wrangler deploy. Authentication and account ownership remain user-controlled. No token is stored in repository.
+
+## Development scope
+Deployment canonical HTML: dashboard/public/index.html. Earlier dashboard/manual_w1.html is the historical standalone version; do not edit it for new cloud changes. Mobile uses card rows below 600px, scroll to selected detail, and larger inputs. Manifest, icon, security headers and static-only config added. No D1, service worker, login, actual market data, automated predictions. Actual deployment requires authorized Cloudflare account; not executed by A. GitHub main and B/C result paths unchanged. 7 logic/mock DOM/config checks passed in JS runtime; browser/device/network verification pending. Tests: initial 104 rows; mobile labels; mobile click scrolls to detail; watch state persists; batch prompt still present; manifest refs exist; asset directory isolated.
+Official docs: https://developers.cloudflare.com/workers/static-assets/migration-guides/github-pages-to-workers/ ; https://developers.cloudflare.com/workers/ci-cd/builds/configuration/
