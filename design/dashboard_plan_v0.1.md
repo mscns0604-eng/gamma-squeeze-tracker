@@ -9,15 +9,15 @@
 
     GAMMA SQUEEZE TRACKER    [연구 / EOD / 지연 / 장중] [회차▼] [파일 가져오기]
     기준 SHA / score v / universe v    기준 ET·KST / 게시시각 / 마지막 정상 데이터
-    [목록 확보 23 / 약100*] [스캔 완료 —] [잠정 경보 —] [검증 —] [계약 적격 —]
+    [연구 목록 102 / 102] [브로커 독립확인 미완료] [스캔 완료 —] [잠정 경보 —] [검증 —] [계약 적격 —]
     A 배정 x/y | B 배정 x/y | teemshn 감사 x/y | 데이터 충족률 | 오류 및 지연
     [감마 신호] [옵션 활동 관찰] [계약 평가] [연구 전용] [감사/보류] [성과]
     검색 | 산업 | A/B | 진행 단계 | 방향 근거 | 데이터 신선도 | 감사 | 만기 | 리셋
     티커 │ P 잠재력 │ I 점화 │ 신호 S │ 단계 │ 방향 근거 │ 계약 T │ 감사 │ 시각
     ...  │   —      │   —    │   —    │ 미확인 │ unknown   │ —     │ —    │ —
-    하단: 표시/전체 목록 수, 연구 범위, null 사유, 제외 수. *약100은 공식 안내 추정 분모
+    하단: 표시/전체 목록 수, 연구 범위, null 사유, 제외 수. 102는 사용자 제공 mPOP 연구 스냅샷 분모
 
-실제 목록 23개는 입력 후보 목록이지 스캔 완료 수가 아님. 현재 전체 순위가 차단되어 점수/순위 열에 미산출 표시. 알려진 부분 목록은 알파벳순, 정렬은 실측 가능한 원수치/티커로만 허용하며 '부분 연구' 명시. 새 4개 스트레스 종목은 별도 연구 코호트. 샘플 화면은 demo watermark와 가상 ticker만 사용.
+최신 main e8e7a4b00531e3ddc78a0c7129e928c45da2508a에서 사용자 제공 mPOP 102종목 연구 목록 확보(102행, 102 unique). 이는 독립적으로 확인된 브로커 전체 총건수 또는 실제 스캔 완료 수가 아니다. 연구 목록 대비 스캔율과 공식 적격 여부를 분리하며 연구 정렬은 승인 모델/데이터 전에는 원수치/티커만. 실제 거래 순위는 rank_eligible=false로 차단. RGTI/SMR은 현재 연구 목록에도 포함, QUBT/ACHR은 목록에 없어 스트레스 전용; 같은 종목을 이중 집계하지 않고 cohort 태그로 연결한다. 샘플 화면은 demo watermark와 가상 ticker만 사용.
 
 ## 2. 목록과 정렬/경보
 | 화면 | 표시와 정렬 규칙 |
@@ -25,7 +25,7 @@
 | 감마 신호 | P/I/신호 S, 조건부 증폭 범위, 방향 증거, 단계, 최초 감지, cutoff, 신선도·coverage·audit. 검증/잠정 순위 분리. 전체 목록·비교 가능 모델 없으면 순위 미표시 |
 | 옵션 활동 관찰 | OI·volume 및 현물 이상 등 관측 가능 원수치/변화; Greeks/참조 이력 부족 시 감마 점수처럼 표현하지 않음 |
 | 계약 평가 | 한 행 한 계약: 티커, C/P, 만기 ET, strike, DTE, bid/ask, IV, delta, 거래 상태, T, 최대 프리미엄 손실, 비용, 호가시각; 적격 검증 계약만 정식 순위 |
-| 연구 전용 | broker unknown, partial universe, stress/control cohort. 정식 순위/거래 신호와 분리 |
+| 연구 전용 | broker unknown, user-supplied research/partial universe, stress/control cohort. 정식 순위/거래 신호와 분리 |
 | 감사/보류 | 원인 severity, 영향 종목/계약, 변경 revision, pending/held, 증거/재시험 링크 |
 | 성과 | 검증 전 '미측정'; 가격 대리 라벨 및 계약 호가 성과 분리 |
 
@@ -56,5 +56,5 @@ Alert 카드: alert_id, 종목, 종류, first_detected/available/published, 해�
 신규 bundle 검증 실패 시 기존 정상 bundle 유지+오류 표시; 기존 시각을 최신으로 바꾸지 않음. 점수 계산/정규화는 UI 금지. 연구 모드/실측 모드/가상 demo 색/문자 분리. 브라우저 새로고침에도 same run/revision 재현.
 
 ## 6. 수용 테스트 (미실행)
-UI-01 부분 목록 → 전수 순위 없음; UI-02 스캔 미시작 23 ≠ 완료 23; UI-03 0/null 서로 구별; UI-04 score/ref/mode 불일치 정렬 금지; UI-05 stale bundle과 새 오류 표시; UI-06 pending/not_reviewed ≠ verified; UI-07 계약 gate 실패, P는 유지; UI-08 float 충돌 SI ratio hold, 원수치 표시; UI-09 연구 종목 정식 순위 제외; UI-10 가상 watermark 및 실측과 혼용 차단; UI-11 정정 lineage/이전 revision 재조회; UI-12 조정계약/만기 필터 및 null chart gap; UI-13 cutoff/게시시각 표시; UI-14 미래정보/원천 HTML 주입 방어.
+UI-01 부분 목록 → 전수 순위 없음; UI-02 스캔 미시작 102 ≠ 완료 102; UI-03 0/null 서로 구별; UI-04 score/ref/mode 불일치 정렬 금지; UI-05 stale bundle과 새 오류 표시; UI-06 pending/not_reviewed ≠ verified; UI-07 계약 gate 실패, P는 유지; UI-08 float 충돌 SI ratio hold, 원수치 표시; UI-09 연구 종목 정식 순위 제외, 102 연구 스냅샷과 독립 확인 구별, 코호트 중복 방지; UI-10 가상 watermark 및 실측과 혼용 차단; UI-11 정정 lineage/이전 revision 재조회; UI-12 조정계약/만기 필터 및 null chart gap; UI-13 cutoff/게시시각 표시; UI-14 미래정보/원천 HTML 주입 방어.
 구현 단계에서 자동 테스트와 수동 화면 검수(1440/1024/모바일, 키보드)를 기록한다.
