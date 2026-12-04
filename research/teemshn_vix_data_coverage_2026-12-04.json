@@ -1,0 +1,62 @@
+{
+  "kind": "source_availability_audit_not_market_performance",
+  "retrieved_date_kst": "2026-12-04",
+  "sources": [
+    {
+      "series": "VIXCLS",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS",
+      "rows_extracted": 968,
+      "min_date": "2022-04-18",
+      "max_date": "2025-12-31",
+      "warmup_2023_nonnull": 257
+    },
+    {
+      "series": "VXVCLS",
+      "url": "https://fred.stlouisfed.org/data/VXVCLS",
+      "rows_extracted": 912,
+      "min_date": "2022-07-05",
+      "max_date": "2025-12-31",
+      "warmup_2023_nonnull": 250
+    }
+  ],
+  "annual_coverage": [
+    {
+      "year": 2024,
+      "dates_vix": 262,
+      "dates_vix3m": 262,
+      "vix_nonnull": 259,
+      "vix3m_nonnull": 252,
+      "both_nonnull": 252,
+      "vix_only_dates": [
+        "2024-01-15",
+        "2024-02-19",
+        "2024-05-27",
+        "2024-06-19",
+        "2024-07-04",
+        "2024-09-02",
+        "2024-11-28"
+      ],
+      "vix3m_only_dates": []
+    },
+    {
+      "year": 2025,
+      "dates_vix": 261,
+      "dates_vix3m": 261,
+      "vix_nonnull": 258,
+      "vix3m_nonnull": 250,
+      "both_nonnull": 250,
+      "vix_only_dates": [
+        "2025-01-09",
+        "2025-01-20",
+        "2025-02-17",
+        "2025-05-26",
+        "2025-06-19",
+        "2025-07-04",
+        "2025-09-01",
+        "2025-11-27"
+      ],
+      "vix3m_only_dates": []
+    }
+  ],
+  "notes": "No raw copyrighted data or 2026 holdout rows. Observed date rows before stock exchange calendar join; neither model sample counts nor achieved returns. CSV extraction blocked by tool format; FRED table observations collected and deduplicated."
+}
