@@ -1,13 +1,13 @@
 {
-  "universe_version": "2026-12-04-partial-v1",
+  "universe_version": "2026-12-04-partial-v2",
   "as_of_kst": "2026-12-04",
   "broker": "Samsung Securities",
   "scope": "US equity option underlyings only",
   "status": "PARTIAL_NOT_FINAL",
   "official_approximate_count": 100,
-  "verified_public_listing_count": 22,
-  "announced_listing_count": 1,
-  "total_rows": 23,
+  "verified_public_listing_count": 92,
+  "announced_listing_count": 0,
+  "total_rows": 92,
   "full_list_source": "POP HTS #6371 해외옵션가능종목 or mPOP 해외옵션가능종목",
   "full_list_retrieved": false,
   "rank_eligible": false,
@@ -25,7 +25,24 @@
     "ANT is listed in 2026-11-25 official announcement; independent current contract verification pending.",
     "English names and sectors are normalized descriptive labels, not broker-issued classifications.",
     "No other broker lists or exchange-listed options substituted.",
-    "Historical broker eligibility not verified; retrospective use of current constituents needs explicit survivorship-bias disclosure."
+    "Historical broker eligibility not verified; retrospective use of current constituents needs explicit survivorship-bias disclosure.",
+    "Batch 1 confirms underlying listing in user-supplied broker UI, not executable contracts. source_url is contextual official guide or prior announcement, source_scope identifies actual screenshot evidence. Prices/volumes omitted. English names/sectors are descriptive, not broker classifications.",
+    "verified_public_listing includes user-supplied broker UI listing evidence; no statement of live order eligibility."
   ],
-  "next_required": "Supply or access full HTS #6371/mPOP list; reconcile additions/delisting, verify contract availability, then freeze complete universe and allocate A/B."
+  "next_required": "Ingest remaining two screenshots, check continuity and terminal list boundary, reconcile prior-only entries, verify individual contract availability, then freeze universe and allocate A/B.",
+  "mPOP_screenshot_confirmed_count": 91,
+  "prior_only_count": 1,
+  "prior_only_tickers": [
+    "HOOD"
+  ],
+  "screenshot_batch1": {
+    "images": 10,
+    "visible_rows": 100,
+    "overlap_duplicates": 9,
+    "unique_tickers": 91,
+    "additional_images_expected": 2,
+    "list_end_verified": false,
+    "sort": "popularity",
+    "source": "user-supplied Samsung Securities mPOP overseas equity options eligible list, 2026-12-04"
+  }
 }
