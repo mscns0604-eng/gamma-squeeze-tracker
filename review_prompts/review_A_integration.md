@@ -35,3 +35,6 @@ A가 조항별 제안 표를 작성: ID, 제안자, 기준 SHA/원문, 현 규�
 
 ## 이번 산출물
 dashboard_plan_v0.1.md, data_contract_v0.1.md, A_review_v0.1.md를 함께 제안. 실제 스키마/엔진/실거래 데이터/대시보드 구현 및 성능 검증은 별도 단계다.
+
+## 동시 변경 반영 (main e8e7a4b00531e3ddc78a0c7129e928c45da2508a)
+사용자 제공 mPOP 12장 기반 102종목 연구 목록 확보. A가 CSV 102행/102개 고유 ticker 및 metadata를 직접 검사함. G0/A-03은 사용자 제공 연구 목록의 배정 가능성, 독립 브로커 전체 경계 확인, 계약별 신규/청산 적격성을 별도 게이트로 판단한다. 현재 research_universe_ready=true, rank_eligible=false. A/B 연구 배정은 동일 버전으로 가능하나 실제 전수 스캔/정식 순위/계약 적격은 주장하지 않는다. teemshn의 독립 목록 감사 및 계약 확인은 별도. A는 main 파일을 수정하지 않았다.
