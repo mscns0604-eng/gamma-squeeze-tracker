@@ -1,0 +1,8 @@
+ticker,cohort,L0_full,L1_full,L2_full,L3_full,notes
+AAPL,broker_list_confirmed,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV
+TSLA,broker_list_confirmed,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV
+BAC,broker_list_confirmed,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV
+RGTI,broker_list_confirmed,BLOCKED,BLOCKED,BLOCKED,BLOCKED,manual exploratory price sample only
+QUBT,research_only,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV
+ACHR,research_only,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV
+SMR,broker_list_confirmed,BLOCKED,BLOCKED,BLOCKED,BLOCKED,no full verified OHLCV

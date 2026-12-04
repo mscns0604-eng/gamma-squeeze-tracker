@@ -1,0 +1,29 @@
+{
+  "version": "B-reference-preflight-02",
+  "status": "provisional_not_frozen",
+  "development": "2024",
+  "validation": "2025 (sample exposure disclosed)",
+  "evaluation": "C only 2026-01-02 to 2026-11-30",
+  "fixed_scope": [
+    "AAPL",
+    "TSLA",
+    "BAC",
+    "RGTI",
+    "QUBT",
+    "ACHR",
+    "SMR"
+  ],
+  "model_status": {
+    "M0": "BLOCKED_FULL_DATA",
+    "M1": "BLOCKED_FULL_DATA",
+    "M2": "BLOCKED_FULL_DATA",
+    "M3": "BLOCKED_FULL_DATA",
+    "M4": "BLOCKED_FULL_DATA",
+    "M5": "BLOCKED_FULL_DATA",
+    "M6": "BLOCKED_FULL_DATA",
+    "M7": "BLOCKED_FULL_DATA"
+  },
+  "risk_budget": null,
+  "execution_quotes": null,
+  "notes": "Synthetic reference tests, no production scoring or tuning. 2025 RGTI Jan and VIX Apr sample exposure; exclude from blind validation or label exploratory. No raw market data committed."
+}
