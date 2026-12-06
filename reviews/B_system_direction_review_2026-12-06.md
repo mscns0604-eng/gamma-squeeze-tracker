@@ -1,0 +1,50 @@
+# B — 전체 시스템 방향 및 역할 재검토 (2026-12-06 KST)
+상태: PROPOSED / 사용자 답변·A 통합·C 독립검토 전. 기존 기준·가중치·고정 7종목·평가기간·권리·비용 0원·실거래 금지 변경 없음. 실제 수집/배포/자동화 설치 없음.
+검토 기준: main a0d5fd715685b7c4efa4bc342ee7384e31a26c0d, README.md, AGENTS.md, tests/pilot_v0.2/B_test_instruction.md, C_test_instruction.md, weekly_option_protocol.md 및 P1 관련 기존 지침, research/B_watch_collection_checkpoint_2026-12-04.md, audits/2026-12-04_B_P1_metadata/teemshn_audit.md. A 설계: a/pilot-foundation-w1 459b70920a96f147f7ee4c1c2b973f8e3db48e66, design/W1_storage_decision_v0.1.md 및 W1_dashboard_data_exchange_v0.1.md. C의 공개 접근·품질 감사 및 데이터 인계만 열람, 봉인 성과/A 독립 결과 미열람. 이전 B의 RGTI Oct-Nov 공개 관측 노출은 기존 checkpoint에 기록되어 있음.
+
+## 1. 최종 목표 / 현 상태
+주간 롱콜의 실제 호가 기반 모의 순성과와 위험 개선을 검증하는 의사결정 지원. 주가 급등 예측은 보조, 감마 인과 및 딜러 포지션은 미확인. 데이터 확보→가격/변동성/수급/감마 조건→계약 경제성→진입·청산→동결 예측→관측 성과→독립 검증→개선의 폐쇄 루프. 아직 공식 랭킹/실시간 신호/운영 성과 없음.
+- B: 두 API 인증/쿼터 실측, 9개 탐색 관측, OI 교집합 및 감마 집중 예비 진단, 수동 25/10/3 후보, 합성 시험. 정식 P/I/H_time/T/R, M0~7 동일표본 비교, 수익률 검증, 영구 원자료 저장 및 제출 자동화 미완료. 102개 식별자 확인 != 전수 정량 스캔. 25/10/3 및 RGTI 지정은 연구 작업순서이지 랭킹 아님.
+- C: 공개 Cboe 3지수, FINRA SI 7종목 역사 경로/공표 문제/부분 옵션 자료 실측; latest C-P1 metadata audit 6개 검사 일치, 시장 정확성이나 성과 승인이 아님. major holds 01/02/03/04/05/07; improvement 06. 시각, 권리, 재현, 제외 사유, 전체 체인/정정, 비용 및 동결, 제출 스키마/실제 배포 확인 필요.
+- A: 로컬 JSON.gz+manifest 합성 저장소, coverage-only 데이터 뷰 및 규격 초안. B 실제 PC에서 합성 fixture 15개 보고 PASS(첫 wrapper exit code null), 별도 실제 gzip smoke exit 0. 실제 라이브 adapter/실데이터 archive/승인 exchange 스키마/정식 발행 및 공통 정책 동결 미완료.
+- 권리 결정 unknown→차단. 무료 Market Data 지연>=24h, Tradytics 장중 갱신은 미입증. 100000 quota 체험 추정, plan 미검증. 원자료가 없어 이전 수치 재현 불가. 무료 데이터로 검증된 실시간 전략이라고 주장 금지.
+
+## 2. 역할과 책임 (운영 제안, 독립 시험 예외 유지)
+사용자: 목표, 손실 허용도, 비용, 운용 cadence/알림, 데이터 사용권, 최종 변경 승인. 거래 판단/실거래 별도.
+A: 통합 책임, 단일 표준/스키마·권리 게이트·공통 정책/모델 버전·배정·릴리스/rollback·작업 상태. 운영에서 B와 같은 종합 분석 규격으로 배정군 분석(기존 README), 독립 고정 7 교차시험 예외. B 모델 임의 수정 금지. 공개 뷰는 허가된 결과만.
+B: 데이터 파이프라인/퀀트 연구 및 운영 분석 책임. 공급원별 로컬 수집 adapter(저장 core A 소유 계약 연계), 재사용, 품질·시간 조인, 특징·감마/옵션 경제성 엔진, 객관적 후보선정, 연구/예측/성과 패킷, 정정 요청 및 실패 분류. A의 시스템 공통 규격과 충돌시 제안 후 승인. 모델·가중치 승인 전 변경 금지.
+C: 권리 결정 근거 검토, 독립 표본 재수집/재계산(허용된 환경), 전수 기계적 검사+위험기반 표본 감사, holdout, 반례, 오탐/미탐, 순성과/꼬리손실 및 변경 전후 비교, 정확한 revision 감사. 공급자 권리를 C 자체 승인으로 대체하지 않음. 오류 발견시 원자료/원 예측 직접 수정 금지. 치명/중대 hold는 affected 출력 및 승인 랭킹 차단. C가 수집 일상 전부를 수작업으로 재실행할 필요는 없음.
+공통: 세 계정은 상시 서로 호출하는 프로세스 아님. 사용자 PC 실행기(승인된 로컬 환경, 비공유)와 공용 허용 작업큐/상태/승인 수신을 통하여 조정. 권한과 데이터 공유권 없이 원자료 공유 금지. 실시간 자동 거래 없음.
+
+## 3. 최종 흐름
+공용 102 연구목록(개별 계약 적격 별도)→저비용 1/5/20일/RVOL 기본 스캔→25 관찰, 10 심층 체인, 3 집중 관측+비교군3, RGTI 지정 중복 제거→수집 권리/쿼터/달력/가용성 확인→요청키 MISS만 실제 API→로컬 원자료 exact bytes JSON.gz/manifest 및 권리별 retention→공통 관측 스키마와 quality report→B(및 운영 A) 결정론적 feature/model code→P/I/G + H_time/T/R + 반례/상태→조건부 계약 후보/no_trade/hold→예측·정책·비용·기간 동결→후속 독립 outcome 기록→C 검증→A 승인 release/dashboard→주별 성과와 실패 원인 분석→변경 제안/새 구간 독립 검증. 순위 전 모델 승인 및 broker open/close 확인.
+EOD(지연 정보)와 장중 관측 separate pipeline: 데이터의 실제 available_at 기준, 전일/24h 지연을 오늘의 실시간 점화로 표시 금지. 장중 권한 미입증이면 실제 장중 호가 기반 손절/진입 성과 HOLD, 모형 stress만 분리. 일봉은 분단위 경로 순서 알 수 없음. User mPOP 실제 확인과 자동 주문 별도.
+공개 대시보드는 연구 상태·검증·데이터 신선도·권리 명시. 허용된 경우만 값/점수/계약/성과 표시. 개인 분석 뷰는 로컬 실행을 우선 검토; Cloudflare Access/private repo도 권리 대체 아님. C 감사 전 예비와 승인 결과 분리, 권리 철회/만료시 last-good 포함 fail closed.
+
+## 4. B 보완 우선순위
+B-OP01 [P0] C-P1-02/06 대응: plan/retention/processing rights 확인 및 승인된 A storage core용 실제 공급자 adapter. 사전 rights gate, cache hit=0 API, 원자적 gzip/manifest, SHA256, file lock, crash orphan 복구, 삭제 검증/receipt, hard process deadline/cancel, 순차 최대10 요청(초기), 15초 timeout, 최대2 retries, 5분, 429/401/403/unknown safe stop, 80/100 MD·40/50 TD 연구 예산. 실제 플랜 확인 전 신규 원자료 재요청 금지.
+B-OP02 [P0] C-P1-01/03/04 대응: PIT data quality engine. observed/available/retrieved/cutoff, ET/holiday/DST, OI/SI publication/vintage, underlying/chain sync, actual contract multiplier/deliverable, full chain denominator, partial/duplicate/conflict, excluded row causes (0DTE/invalid OI/strike/adjusted/age etc), provider definitions, unknown vs zero. Same scope and per-field coverage.
+B-OP03 [P1] objective screening and anti-selection-bias: 102 same-cutoff basic features, robust normalized 1/5/20 changes (absolute and sign separate), RVOL, free float and SI/DTC when available; thematic bias capped research preference; comparable option liquidity near spot; 25/10/3 queue with fixed comparison/random sample and inclusion/exclusion reasons; retain non-selected/missed, not retrospectively select winners; existing fixed pilot unchanged.
+B-OP04 [P1] reproducible P/I/G and scenario engine: P1~3/I1~4 and proper multiplier, near spot/DTE buckets, matched OI/new/expiry/roll separated, IV/VIX interactions, dealer sign unknown, stress sign/size, normalization prior60 min40, cross section min20; feature dictionary/formula version/fixture/evidence. Partial raw diagnostics != formal score. Do not build complex model before baseline validation.
+B-OP05 [P1] contract economics H_time/T/R: core 3–4/5–7/8–12 DTE, actual expiry, ATM/OTM ex ante slots, spread/size/OI/volume, IV crush/time decay/underlying stress, price premium and max loss, costs and broker checks. G high not sufficient; trade/no_trade/hold explicit. No guaranteed fill at stop/target.
+B-OP06 [P1] C-P1-05: frozen prediction/outcome and weekly evaluation. M0 base/M1 momentum, M2 SI/M3 VIX, M4–7 incremental gamma/other features; equal sample and alert budget, policies/cost/exposure. Entry ask→exit bid, fees/slippage; baseline and ablation, mean/median/CVaR/maximum drawdown/full premium loss/no_trade/missingness; no official returns before observed quotes and fixed common budget. Missing historical periods not replaced by future data; locked C period unchanged, public exposure disclosure.
+B-OP07 [P1] C-P1-07: exporter and audit handoff, machine-readable JSON plus summary, run_id/revision/rights/ref/hash (only permitted public digest), strict validation, status/reason/evidence, C field-specific audit, correction/new revision never overwrite frozen original. A controls approved schema/production release; B owns exporter.
+B-OP08 [P2] monitoring and improvement: daily/weekly report, freshness, quota, cache hit, held/missing, missed events, model drift and false alarms, scheduled local bounded execution only after approval; no retraining from C held-out outcomes or unregistered retrospective changes. No paid feeds without approval.
+
+## 5. Acceptance and decisions
+1. Data gate: C documented rights + user confirms plan/expiry, A production adapter and B implementation with permitted small batch, physical local storage/readback/hash, duplicate run zero calls, revocation/timeout/partial tests; 100% planned request statuses recorded (not all succeeded). No actual data if blocked.
+2. Research gate: one end-to-end 3 focus+controls permitted run, fixed pilot independently, comparable timestamps/features, complete status even with missing, synthetic 36 subcases not full pipeline; expand to 10+3 after measured quota, then 102 cheap scan. No performance claim until sufficient clean paired sample. Proposed interim fixed 4-week prospective collection progress review is not a statistical validation threshold.
+3. Performance gate: freeze A/C common simulated budget/fees/policy, A/B independent results, C sealed evaluation. Historical chain limitations may require prospective observation; distinguish modeled vs observed. C verifies baseline comparison, net returns and downside, uncertainty. User approves only after evidence.
+4. Operations gate: A approved exchange/rights schema, importer and publisher validated, C scoped audit and hold handling, actual browser/Cloudflare read-back, no stale data shown as live. Daily manual initiation first; optional recurring runner with safety after stability. 
+5. Improvement proposals separate from production; version change, comparative evidence, independent new sample, approval, rollback.
+
+## 6. User questions (all pending; defaults for discussion, not changes)
+Q1 purpose: prior-close/EOD shortlist for next session plus actual mPOP checks, or intraday first ignition detection? Free feeds cannot promise real-time. Recommend staged two-layer, actual decision timing must match available data.
+Q2 horizons/exit: core 3–12 calendar DTE as existing, exit within 1–3 sessions/before expiry vs other? Long call only research, or downturn/puts separate experiment? Existing approved scope long call first; no trade changes.
+Q3 simulated risk: weekly simulated budget B0 and max single-position premium loss, concurrent exposure, loss cutoff. Example unitless B0=100 units; 10 units each cap, 30 simultaneous, 20 weekly loss limit only illustrative not chosen policy; C/A freeze after user approval. Entire premium can be lost.
+Q4 prioritization: prefer early signal at cost of false positives vs confirmation at cost of late entry; recommend separate watch / conditional ignition / contract-eligible, max alerts fixed for comparisons, no forced candidate.
+Q5 operation: local PC can be kept on during US hours and scheduled job approved? Free data research stays manual until production/rights gate; if offline fallback EOD and missing; local-only computed screen accepted when dashboard public rights unavailable?
+Q6 oversight: audit all mechanically, C audit material failures/high-risk candidates and random sample vs every row manually; proposed hybrid; original independent holdout stays untouched.
+Q7 resource constraint: zero additional cost strict or reassess paid intraday only after proven value? Default zero; no purchase. Confirm current plan, expiry and local retention / ask provider for GPT, team and derived-public permissions as needed.
+Q8 dashboard: choose key output (candidate reason/status, signal evolution and contract scenarios, or prediction ledger/weekly risk); recommend all via progressive sections, private local numerical view where rights permit, public permitted metadata only.
+No user response to these questions yet. Do not interpret this proposal as model/automation/data storage/actual trading or cost approval.
