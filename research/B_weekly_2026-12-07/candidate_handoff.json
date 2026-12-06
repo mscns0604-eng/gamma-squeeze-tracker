@@ -1,0 +1,1221 @@
+{
+  "task_id": "B-WEEKLY-2026-12-07-R1",
+  "owner": "B",
+  "next_owner": "A",
+  "status": "REVIEW",
+  "basis_sha": "b2c4698cde7c0ac4c053d04cc03e9a6498b9ee66",
+  "universe_blob": "5ca732dbe7191abbe03b227354dfd66d3af08a00",
+  "universe_version": "2026-12-04-mpop-v1",
+  "reference_session": "2026-12-04",
+  "research_as_of_date_kst": "2026-12-06",
+  "forecast_window_et": [
+    "2026-12-07",
+    "2026-12-11"
+  ],
+  "mode": "exploratory_manual_research",
+  "disclosure_class": "public_metadata_and_original_research_hypotheses_only",
+  "dashboard_publish_status": "HOLD_A_C_RIGHTS_SCHEMA_REVIEW",
+  "formal_prediction_frozen": false,
+  "raw_saved": false,
+  "provider_api_calls": 0,
+  "universe_identifier_count": 102,
+  "visible_source_match_count": 42,
+  "full_comparable_quantitative_scan_count": 0,
+  "not_selected_is_not_no_trade": true,
+  "screen_sources": {
+    "apex": {
+      "url": "https://apexvol.com/unusual-options-activity",
+      "scope": "Dec 4 displayed top 40; market-cap, volume and IV selection floors; not full universe",
+      "match_count": 4
+    },
+    "mc": {
+      "url": "https://marketchameleon.com/Reports/UnusualOptionVolumeReport",
+      "scope": "Dec 4 editorial highlights only, full filtered table not visible",
+      "match_count": 9
+    },
+    "movers": {
+      "url": "https://analyticfinancials.com/news/movers/2026-12-04/",
+      "scope": "Dec 4 abnormal-move published top 60, not entire coverage",
+      "match_count": 1
+    },
+    "gex": {
+      "url": "https://finance.lastguardbot.com/gex",
+      "scope": "Dec 4 visible rows only; provider assumed sign and update times differ, no formal model input",
+      "match_count": 32
+    },
+    "events": {
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026",
+      "scope": "published upcoming earnings highlights, GME estimated only",
+      "match_count": 6
+    }
+  },
+  "selection_method": "all 102 identifiers cross-referenced with visible Dec4 public source shortlists and upcoming event list; choose five different evidence patterns for deeper qualitative review; not full quantitative ranking; no quota forcing; old 25 not a filter",
+  "candidates": [
+    {
+      "ticker": "SNDK",
+      "direction": "conditional_bullish",
+      "hypothesis": "반도체 전반 매도 속 상대강도 및 옵션 활동 지속. 상방 수급이 재차 축적되는지 검사. 공급자 signed GEX proxy 양수도 보고되어 자동 증폭 가정 금지.",
+      "confirm": "개장 이후 전일 범위 상단 돌파와 상대강도 유지; 12/11 근현가·상단 콜의 실제 신규 OI와 호가 확인.",
+      "invalidate": "전일 범위 하단 이탈·SMH 대비 강도 소멸·콜 OI 감소/롤 실패 또는 예산 초과.",
+      "risk": "높은 IV, 주식분할/조정계약 deliverable, 프리미엄 부담. ATM/첫 OTM만, 먼 OTM으로 우회 금지.",
+      "sources": [
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport",
+        "https://apexvol.com/unusual-options-activity",
+        "https://www.spxlens.com/max-pain/sndk",
+        "https://tradytics.com/research/SNDK/options",
+        "https://www.optionistics.com/quotes/option-prices?optsym=SNDK++261211C00103130"
+      ],
+      "old_watch25": true,
+      "status": "WATCH",
+      "trade_status": "HOLD",
+      "dealer_sign": "unknown",
+      "expiry_research_target": "2026-12-11",
+      "contract_id": null,
+      "broker_contract_eligible": null,
+      "price": null,
+      "P": null,
+      "I": null,
+      "G": null,
+      "H_time": null,
+      "T": null,
+      "R": null,
+      "net_roi": null
+    },
+    {
+      "ticker": "ANT",
+      "direction": "conditional_bullish",
+      "hypothesis": "신규 상장 AI 종목의 시장 역행과 근월 옵션 이상거래를 검증. 공급자 proxy 방향 충돌 및 짧은 이력으로 정규화 불가.",
+      "confirm": "금요일 고가 회복·상단 콜 OI 순증·근현가 거래 지속 및 IPO 상품/승수 적격 확인.",
+      "invalidate": "금요일 상승폭 소멸·거래량 둔화·양방향 헤지/롤로 설명되거나 정규화 및 비용 게이트 실패.",
+      "risk": "신규 상장 이력 부족, 고IV, 공급자 정의 차이; 20/60일 기준 부족하면 null.",
+      "sources": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-28",
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport",
+        "https://optioncharts.io/options/ANT/unusual-options",
+        "https://optioncharts.io/options/ANT/gamma-exposure",
+        "https://tradytics.com/research/ANT/options",
+        "https://www.optionistics.com/quotes/stock-option-chains/ANT?date=2026-12-04&expirations=0&expiry=2026-12-11&greeks=0&nonstd=-1&putcall=all&range=ntm"
+      ],
+      "old_watch25": false,
+      "status": "WATCH",
+      "trade_status": "HOLD",
+      "dealer_sign": "unknown",
+      "expiry_research_target": "2026-12-11",
+      "contract_id": null,
+      "broker_contract_eligible": null,
+      "price": null,
+      "P": null,
+      "I": null,
+      "G": null,
+      "H_time": null,
+      "T": null,
+      "R": null,
+      "net_roi": null
+    },
+    {
+      "ticker": "IBM",
+      "direction": "conditional_bullish",
+      "hypothesis": "기술주 매도 대비 상대적 방어 및 콜 중심 이상거래. 양자 관련 공통 촉매와 개별 포지션을 분리.",
+      "confirm": "금요일/목요일 상단 회복, 근월 콜 OI 순증, 종목 상대강도·옵션 경제성 동시 확인.",
+      "invalidate": "반등 실패·콜 활동이 청산/스프레드로 확인되거나 양의 gamma proxy에 따른 가격 고정 가능성, 예산 초과.",
+      "risk": "높은 현물 단가 및 근현가 계약 비용; 높은 거래량만으로 진입하지 않음.",
+      "sources": [
+        "https://apexvol.com/unusual-options-activity",
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport",
+        "https://oicharts.com/us/stocks/IBM",
+        "https://squawkflow.com/ticker/IBM",
+        "https://www.optionistics.com/quotes/stock-option-chains/IBM?date=2026-12-04&expirations=0&expiry=2026-12-11&greeks=0&nonstd=-1&putcall=all&range=ntm"
+      ],
+      "old_watch25": false,
+      "status": "WATCH",
+      "trade_status": "HOLD",
+      "dealer_sign": "unknown",
+      "expiry_research_target": "2026-12-11",
+      "contract_id": null,
+      "broker_contract_eligible": null,
+      "price": null,
+      "P": null,
+      "I": null,
+      "G": null,
+      "H_time": null,
+      "T": null,
+      "R": null,
+      "net_roi": null
+    },
+    {
+      "ticker": "ORCL",
+      "direction": "conditional_bearish_or_reversal",
+      "hypothesis": "기술주 대비 큰 낙폭 및 근월 양방향 이상거래; 일부 공급자의 음수 signed GEX proxy를 실제 dealer sign 아닌 스트레스 가설로 사용. 하방 지속과 숏커버 반등 경쟁.",
+      "confirm": "하방: 금요일 저점 재이탈+근월 풋 OI 증가+XLK 대비 약세; 상방 반증: 금요일 범위 회복+콜 OI 증가. 동시 충족/불명 시 대기.",
+      "invalidate": "하방 가설 중 전일 범위 회복, 풋 OI 감소·IV 급락, 비용/계약 게이트 실패.",
+      "risk": "급락 추격 및 반등, 서로 다른 벤더의 gamma wall 불일치. 실적 일정은 공식 IR 재확인.",
+      "sources": [
+        "https://www.quantisnow.com/articles/chip-selloff-drags-nasdaq-100-down-2-61-as-equal-weight-s-p-slips-0-05",
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport",
+        "https://waveradar.us/gamma/ORCL",
+        "https://optionmind.cloud/options/ORCL/",
+        "https://squawkflow.com/ticker/ORCL",
+        "https://www.aries.com/us/en/stocks/ORCL/options"
+      ],
+      "old_watch25": false,
+      "status": "WATCH",
+      "trade_status": "HOLD",
+      "dealer_sign": "unknown",
+      "expiry_research_target": "2026-12-11",
+      "contract_id": null,
+      "broker_contract_eligible": null,
+      "price": null,
+      "P": null,
+      "I": null,
+      "G": null,
+      "H_time": null,
+      "T": null,
+      "R": null,
+      "net_roi": null
+    },
+    {
+      "ticker": "AVGO",
+      "direction": "uncertain_event_two_sided",
+      "hypothesis": "반도체 매도와 12/9 장후 공식 실적 이벤트가 주간 만기와 겹침. 콜·풋 동시 활동을 관찰; 이벤트 변동과 감마 증폭을 분리.",
+      "confirm": "12/9 실적 이전·이후 분리. 발표 후 유효 호가와 반도체 대비 상대강도, 새 OI 방향이 일치할 때만 각각의 call/put 연구.",
+      "invalidate": "IV crush 후 비용차감 여력 부족·이벤트 갭·불충분한 시점/호가, 상하 방향 근거 충돌.",
+      "risk": "실적·FOMC·CPI 중첩 및 고가 근현가 옵션. 먼 OTM으로 예산 우회하지 않음.",
+      "sources": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+        "https://optionmind.cloud/options/AVGO/",
+        "https://flowmonkey.net/levels/avgo/options-flow",
+        "https://firmtape.com/gex/avgo",
+        "https://optionsbell.com/unusual-options-activity/2026-12-04"
+      ],
+      "old_watch25": false,
+      "status": "WATCH",
+      "trade_status": "HOLD",
+      "dealer_sign": "unknown",
+      "expiry_research_target": "2026-12-11",
+      "contract_id": null,
+      "broker_contract_eligible": null,
+      "price": null,
+      "P": null,
+      "I": null,
+      "G": null,
+      "H_time": null,
+      "T": null,
+      "R": null,
+      "net_roi": null
+    }
+  ],
+  "coverage": [
+    {
+      "ticker": "AAL",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "ABNB",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "ADBE",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AI",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AMC",
+      "sector": "Communication services",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AMD",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AMZN",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "ANT",
+      "sector": "unknown",
+      "observed_source_ids": [
+        "mc",
+        "gex"
+      ],
+      "research_selection": "WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "ASTS",
+      "sector": "Communication services",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "AVGO",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "BA",
+      "sector": "Industrials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "BABA",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "BAC",
+      "sector": "Financials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "BE",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "BMNR",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "C",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CIEN",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "COHR",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "COIN",
+      "sector": "Financials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "COST",
+      "sector": "Consumer staples",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CPNG",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CRCL",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CRM",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CRWV",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CSCO",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "CVX",
+      "sector": "Energy",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "DELL",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "DIS",
+      "sector": "Communication services",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "F",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "movers",
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "FIG",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "FSLR",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GEV",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GM",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GME",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GOOGL",
+      "sector": "Communication services",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GRAB",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "GS",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "HD",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "HOOD",
+      "sector": "Financials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "IBM",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "apex",
+        "mc"
+      ],
+      "research_selection": "WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "INTC",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "IONQ",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "apex",
+        "mc"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "IREN",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "JNJ",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "JPM",
+      "sector": "Financials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "KO",
+      "sector": "Consumer staples",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "LCID",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "LITE",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "LLY",
+      "sector": "Health care",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "LMT",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "LULU",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "events"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MA",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MARA",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MCD",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "META",
+      "sector": "Communication services",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MRK",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MRNA",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MRVL",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MSFT",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MSTR",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "mc",
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "MU",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "NFLX",
+      "sector": "Communication services",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "NKE",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "NVDA",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "mc",
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "NVO",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "OKLO",
+      "sector": "Energy",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "ORCL",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "mc",
+        "gex"
+      ],
+      "research_selection": "WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "OXY",
+      "sector": "Energy",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PANW",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "mc"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PEP",
+      "sector": "Consumer staples",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PFE",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PG",
+      "sector": "Consumer staples",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PLTR",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "PYPL",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "QBTS",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "QCOM",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "RBLX",
+      "sector": "Communication services",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "RDDT",
+      "sector": "Communication services",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "RGTI",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "apex",
+        "mc"
+      ],
+      "research_selection": "MANDATORY_SEPARATE_WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "RIVN",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "RKLB",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SBUX",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SHOP",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SMCI",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SMR",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SNDK",
+      "sector": "Technology",
+      "observed_source_ids": [
+        "apex",
+        "mc",
+        "gex"
+      ],
+      "research_selection": "WATCH",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SOFI",
+      "sector": "Financials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "SPCX",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "TEM",
+      "sector": "Health care",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "TSLA",
+      "sector": "Consumer discretionary",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "TSM",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "U",
+      "sector": "Technology",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "UBER",
+      "sector": "Industrials",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "UNH",
+      "sector": "Health care",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "UPS",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "V",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "VRT",
+      "sector": "Industrials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "VZ",
+      "sector": "Communication services",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "WFC",
+      "sector": "Financials",
+      "observed_source_ids": [],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "WMT",
+      "sector": "Consumer staples",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    },
+    {
+      "ticker": "XOM",
+      "sector": "Energy",
+      "observed_source_ids": [
+        "gex"
+      ],
+      "research_selection": "NOT_SELECTED_THIS_REVIEW",
+      "formal_score": null,
+      "formal_rank": null,
+      "full_metrics_status": "MISSING_NOT_EXCLUDED"
+    }
+  ]
+}
