@@ -11,3 +11,6 @@
 
 /data/latest.json
   Cache-Control: no-store
+
+/data/weekly-research.json
+  Cache-Control: no-store

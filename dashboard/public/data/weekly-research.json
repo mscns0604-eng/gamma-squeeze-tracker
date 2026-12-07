@@ -1,0 +1,216 @@
+{
+  "schema": "public-research-document-index-v1",
+  "release_id": "weekly-2026-12-07-r1",
+  "reference_session": "2026-12-04",
+  "research_window": [
+    "2026-12-07",
+    "2026-12-11"
+  ],
+  "mode": "exploratory_document_preview",
+  "official_exchange": "HOLD",
+  "b": {
+    "commit": "c2aee1e426c3b390ff91980d4fc1a5de3137d640",
+    "task": "B-WEEKLY-2026-12-07-R1",
+    "source": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/c2aee1e426c3b390ff91980d4fc1a5de3137d640/research/B_weekly_2026-12-07/research_handoff.md",
+    "handoff": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/c2aee1e426c3b390ff91980d4fc1a5de3137d640/research/B_weekly_2026-12-07/candidate_handoff.json",
+    "identifiers": 102,
+    "source_matches": 42,
+    "full_scan": 0,
+    "candidate_count": 5,
+    "freeze": false,
+    "publish_gate": "HOLD_A_C_RIGHTS_SCHEMA_REVIEW",
+    "candidates": [
+      {
+        "ticker": "SNDK",
+        "direction": "conditional_bullish",
+        "hypothesis": "반도체 전반 매도 속 상대강도 및 옵션 활동 지속. 상방 수급이 재차 축적되는지 검사. 공급자 signed GEX proxy 양수도 보고되어 자동 증폭 가정 금지.",
+        "confirm": "개장 이후 전일 범위 상단 돌파와 상대강도 유지; 12/11 근현가·상단 콜의 실제 신규 OI와 호가 확인.",
+        "invalidate": "전일 범위 하단 이탈·SMH 대비 강도 소멸·콜 OI 감소/롤 실패 또는 예산 초과.",
+        "risk": "높은 IV, 주식분할/조정계약 deliverable, 프리미엄 부담. ATM/첫 OTM만, 먼 OTM으로 우회 금지.",
+        "expiry_target": "2026-12-11",
+        "status": "WATCH",
+        "trade_status": "HOLD"
+      },
+      {
+        "ticker": "ANT",
+        "direction": "conditional_bullish",
+        "hypothesis": "신규 상장 AI 종목의 시장 역행과 근월 옵션 이상거래를 검증. 공급자 proxy 방향 충돌 및 짧은 이력으로 정규화 불가.",
+        "confirm": "금요일 고가 회복·상단 콜 OI 순증·근현가 거래 지속 및 IPO 상품/승수 적격 확인.",
+        "invalidate": "금요일 상승폭 소멸·거래량 둔화·양방향 헤지/롤로 설명되거나 정규화 및 비용 게이트 실패.",
+        "risk": "신규 상장 이력 부족, 고IV, 공급자 정의 차이; 20/60일 기준 부족하면 null.",
+        "expiry_target": "2026-12-11",
+        "status": "WATCH",
+        "trade_status": "HOLD"
+      },
+      {
+        "ticker": "IBM",
+        "direction": "conditional_bullish",
+        "hypothesis": "기술주 매도 대비 상대적 방어 및 콜 중심 이상거래. 양자 관련 공통 촉매와 개별 포지션을 분리.",
+        "confirm": "금요일/목요일 상단 회복, 근월 콜 OI 순증, 종목 상대강도·옵션 경제성 동시 확인.",
+        "invalidate": "반등 실패·콜 활동이 청산/스프레드로 확인되거나 양의 gamma proxy에 따른 가격 고정 가능성, 예산 초과.",
+        "risk": "높은 현물 단가 및 근현가 계약 비용; 높은 거래량만으로 진입하지 않음.",
+        "expiry_target": "2026-12-11",
+        "status": "WATCH",
+        "trade_status": "HOLD"
+      },
+      {
+        "ticker": "ORCL",
+        "direction": "conditional_bearish_or_reversal",
+        "hypothesis": "기술주 대비 큰 낙폭 및 근월 양방향 이상거래; 일부 공급자의 음수 signed GEX proxy를 실제 dealer sign 아닌 스트레스 가설로 사용. 하방 지속과 숏커버 반등 경쟁.",
+        "confirm": "하방: 금요일 저점 재이탈+근월 풋 OI 증가+XLK 대비 약세; 상방 반증: 금요일 범위 회복+콜 OI 증가. 동시 충족/불명 시 대기.",
+        "invalidate": "하방 가설 중 전일 범위 회복, 풋 OI 감소·IV 급락, 비용/계약 게이트 실패.",
+        "risk": "급락 추격 및 반등, 서로 다른 벤더의 gamma wall 불일치. 실적 일정은 공식 IR 재확인.",
+        "expiry_target": "2026-12-11",
+        "status": "WATCH",
+        "trade_status": "HOLD"
+      },
+      {
+        "ticker": "AVGO",
+        "direction": "uncertain_event_two_sided",
+        "hypothesis": "반도체 매도와 12/9 장후 공식 실적 이벤트가 주간 만기와 겹침. 콜·풋 동시 활동을 관찰; 이벤트 변동과 감마 증폭을 분리.",
+        "confirm": "12/9 실적 이전·이후 분리. 발표 후 유효 호가와 반도체 대비 상대강도, 새 OI 방향이 일치할 때만 각각의 call/put 연구.",
+        "invalidate": "IV crush 후 비용차감 여력 부족·이벤트 갭·불충분한 시점/호가, 상하 방향 근거 충돌.",
+        "risk": "실적·FOMC·CPI 중첩 및 고가 근현가 옵션. 먼 OTM으로 예산 우회하지 않음.",
+        "expiry_target": "2026-12-11",
+        "status": "WATCH",
+        "trade_status": "HOLD"
+      }
+    ]
+  },
+  "c": {
+    "commit": "f73389d776356f27957f8d78442e002f9fd8e461",
+    "source": "https://github.com/mscns0604-eng/gamma-squeeze-tracker/blob/f73389d776356f27957f8d78442e002f9fd8e461/audits/2026-12-06_weekly_close_exploratory/teemshn_audit.md",
+    "run_id": "C-20261206-WEEKLY-EXPLORATORY-01",
+    "window": [
+      "2026-12-01",
+      "2026-12-04"
+    ],
+    "underlyings": 104,
+    "sessions": 4,
+    "observations": 416,
+    "scope": "prior_week_exploratory_not_B_candidate_audit",
+    "status": "HOLD",
+    "hypotheses": [
+      {
+        "id": "H01",
+        "title": "P(잠재) 높은 종목에서 I(점화) 동반 시 향후 급등/하락 가속 빈도가 증가",
+        "status": "OPEN"
+      },
+      {
+        "id": "H02",
+        "title": "near-ATM/단기 만기 감마 집중이 현물 변동을 증폭",
+        "status": "OPEN"
+      },
+      {
+        "id": "H03",
+        "title": "volume/OI 이상치가 신규 포지션 구축을 선행",
+        "status": "OPEN"
+      },
+      {
+        "id": "H04",
+        "title": "short dealer gamma가 양/음 방향을 증폭, long gamma가 완충",
+        "status": "OPEN"
+      },
+      {
+        "id": "H05",
+        "title": "현물 +5% 및 거래량 증가가 다음 세션의 상승 지속을 예고",
+        "status": "CONTRARY_CASES"
+      },
+      {
+        "id": "H06",
+        "title": "현물 -5% 및 음의 재료/거래량이 다음 세션 하락을 지속",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H07",
+        "title": "강한 상승 신호는 공통 테마 위험 변화 시 반전한다",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H08",
+        "title": "VIX 상승은 방향이 아니라 변동·거래비용·위험 regime을 조절",
+        "status": "OPEN"
+      },
+      {
+        "id": "H09",
+        "title": "25 관심군은 큰 변동을 농축하지만 102 전수 스캔을 대체 못한다",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H10",
+        "title": "만기 임박 헤지 풀림/롤이 가속 뒤 반전을 만든다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H11",
+        "title": "IV·theta·spread를 고려하면 가격 적중과 옵션 이익은 불일치한다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H12",
+        "title": "공매도 잔고/float 및 DTC가 squeeze 잠재력을 높이며 점화와 상호작용",
+        "status": "OPEN"
+      },
+      {
+        "id": "H13",
+        "title": "max pain으로의 수렴이 만기 근처에 나타난다",
+        "status": "CONTRARY_CASE"
+      },
+      {
+        "id": "H14",
+        "title": "signed flow가 raw call/put ratio보다 방향을 더 잘 판별한다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H15",
+        "title": "동일 테마 경보 집중은 표면 적중률을 과대평가하고 동시 위험을 키운다",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H16",
+        "title": "gross gamma의 절대 크기보다 ADV/유동성 대비 압력과 실행비용이 유용",
+        "status": "OPEN"
+      },
+      {
+        "id": "H17",
+        "title": "갭 후 추격은 전일 종가 기준 적중에 비해 실행 가능성이 낮다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H18",
+        "title": "동시간 매칭 대조군과 시장/섹터 중립 수익이 진짜 추가 설명력을 드러낸다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H19",
+        "title": "단일 점수보다 P/I/H_time/T/R 분리 산출이 가격 방향·거래품질 구별에 유리",
+        "status": "OPEN"
+      },
+      {
+        "id": "H20",
+        "title": "뉴스 최초 공개시점과 재료 유형이 가격 점화 지속성을 조절",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H21",
+        "title": "옵션 감마 모듈의 설명력이 현물 모멘텀보다 독립적이어야 최종 채택 가치가 있다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H22",
+        "title": "하방 가속과 상방 squeeze는 대칭이 아닐 수 있다",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      },
+      {
+        "id": "H23",
+        "title": "수급 흐름의 변곡/약화가 최적 청산 후보 정보를 추가한다",
+        "status": "OPEN"
+      },
+      {
+        "id": "H24",
+        "title": "권리·시점·기업행동·거래 적격성 누락이 성과를 체계적으로 과대추정한다",
+        "status": "SUPPORTIVE_EXPLORATORY"
+      }
+    ]
+  }
+}
