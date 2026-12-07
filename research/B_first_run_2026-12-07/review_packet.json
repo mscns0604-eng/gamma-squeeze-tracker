@@ -1,0 +1,105 @@
+{
+  "task_id": "B-FIRST-102-2026-12-07-R1",
+  "mode": "RETROSPECTIVE_EXPLORATORY",
+  "status": "REVIEW",
+  "source": "coverage_102.json",
+  "synthetic_receipt": "synthetic_test_receipt.json",
+  "universe": 102,
+  "observations": 408,
+  "processed": 102,
+  "official_scores": 0,
+  "actual_contract_results": 0,
+  "raw_retained": false,
+  "live": "DISABLED",
+  "policy_frozen": false,
+  "holdout_used": false,
+  "release": "A_C_REVIEW_REQUIRED",
+  "models": {
+    "M0": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "COMMON_EVALUATION_SAMPLE_NOT_FROZEN"
+    },
+    "M1": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "WARMUP_PIT_MISSING"
+    },
+    "M2": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "WARMUP_SI_VIX_PIT_MISSING"
+    },
+    "M3": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "WARMUP_SI_VIX_PIT_MISSING"
+    },
+    "M4": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "CHAIN_GREEKS_OI_IV_PIT_RIGHTS_MISSING"
+    },
+    "M5": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "CHAIN_GREEKS_OI_IV_PIT_RIGHTS_MISSING"
+    },
+    "M6": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "CHAIN_GREEKS_OI_IV_PIT_RIGHTS_MISSING"
+    },
+    "M7": {
+      "status": "BLOCKED",
+      "score": null,
+      "performance": null,
+      "reason": "CHAIN_GREEKS_OI_IV_PIT_RIGHTS_MISSING"
+    }
+  },
+  "hypotheses": [
+    {
+      "type": "UP_CONTINUATION",
+      "tickers": [
+        "SNDK",
+        "PANW",
+        "ANT",
+        "AMC",
+        "RBLX"
+      ],
+      "status": "WATCH",
+      "score": null
+    },
+    {
+      "type": "DOWN_OR_REVERSAL",
+      "tickers": [
+        "ORCL",
+        "MSTR",
+        "CRWV",
+        "IREN",
+        "OKLO"
+      ],
+      "status": "WATCH",
+      "score": null
+    },
+    {
+      "type": "EVENT_OR_REACCUMULATION",
+      "tickers": [
+        "AVGO",
+        "RGTI",
+        "QBTS",
+        "IONQ"
+      ],
+      "status": "WATCH",
+      "score": null
+    }
+  ],
+  "dashboard": "C/A audit and rights approval before status integration; no numerical market result release"
+}
