@@ -1,0 +1,215 @@
+{
+  "kind": "SYNTHETIC_ONLY",
+  "passed": 28,
+  "total": 28,
+  "cases": [
+    {
+      "id": "T01 score all favorable",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T02 score all adverse",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T03 missing not neutral",
+      "pass": true,
+      "evidence": {
+        "pass": true,
+        "r": {
+          "score": null,
+          "observed_center": 75,
+          "coverage_weight": 50,
+          "lower": 50,
+          "upper": 100,
+          "contributions": {
+            "a": 50,
+            "b": null
+          }
+        }
+      }
+    },
+    {
+      "id": "T04 no observations",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T05 reversal favorable",
+      "pass": true,
+      "evidence": {
+        "pass": true,
+        "r": {
+          "score": 90.6,
+          "observed_center": 90.6,
+          "coverage_weight": 100,
+          "lower": 90.6,
+          "upper": 90.6,
+          "contributions": {
+            "exhaustion": 25,
+            "structure": 25,
+            "flow": 12,
+            "relative": 16,
+            "context": 3.2
+          },
+          "parts": {
+            "exhaustion": 1,
+            "structure": 1,
+            "flow": 0.6,
+            "relative": 0.8,
+            "context": 0.32
+          },
+          "d": 1
+        }
+      }
+    },
+    {
+      "id": "T06 continuing crash adverse",
+      "pass": true,
+      "evidence": {
+        "pass": true,
+        "r": {
+          "score": 14.25,
+          "observed_center": 14.25,
+          "coverage_weight": 100,
+          "lower": 14.25,
+          "upper": 14.25,
+          "contributions": {
+            "exhaustion": -2.4999999999999996,
+            "structure": -25,
+            "flow": -16,
+            "relative": -20,
+            "context": -8
+          },
+          "parts": {
+            "exhaustion": -0.09999999999999998,
+            "structure": -1,
+            "flow": -0.8,
+            "relative": -1,
+            "context": -0.8
+          },
+          "d": 1
+        }
+      }
+    },
+    {
+      "id": "T07 mirrored put symmetry",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T08 missing theme",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T09 flat ER undefined",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T10 ER trend",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T11 LOO self excluded",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T12 small peer unknown",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T13 future release",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T14 exact cutoff",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T15 cost valid",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T16 above budget",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T17 below budget",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T18 no rights",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T19 crossed quotes",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T20 missing actual multiplier",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T21 spot rises but IV loss",
+      "pass": true,
+      "evidence": {
+        "pass": true,
+        "r": {
+          "futureBid": 1.44,
+          "net": -74800,
+          "kind": "synthetic_or_model_stress_not_forecast"
+        }
+      }
+    },
+    {
+      "id": "T22 conflict no suppression",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T23 distortion not reversal",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T24 integer contracts",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T25 zero quote size",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T26 invalid input reject",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T27 duplicate peer reject",
+      "pass": true,
+      "evidence": true
+    },
+    {
+      "id": "T28 insufficient score no fabricated value",
+      "pass": true,
+      "evidence": true
+    }
+  ]
+}
