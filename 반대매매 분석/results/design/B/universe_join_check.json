@@ -1,0 +1,84 @@
+{
+  "source_universe_sha": "5ca732dbe7191abbe03b227354dfd66d3af08a00",
+  "theme_sha": "843404294eb7a44ebd2fa4764bd29d94af7b41b8",
+  "role_sha": "78064a0e221c731ad930443fccd2609dbceea577",
+  "universe_rows": 102,
+  "unique_universe": 102,
+  "theme_rows": 102,
+  "unique_theme": 102,
+  "missing": [],
+  "extra": [],
+  "groups": {
+    "TRANSPORT": 2,
+    "PLATFORM": 14,
+    "AI_SOFT": 11,
+    "MEME": 2,
+    "AI_CHIP": 9,
+    "SPACE": 3,
+    "DEFENSE": 2,
+    "BANK": 5,
+    "POWER": 5,
+    "CRYPTO": 7,
+    "AI_INFRA": 7,
+    "CONSUMER": 10,
+    "CYBER": 2,
+    "OIL": 3,
+    "AUTO": 5,
+    "QUANTUM": 3,
+    "HEALTH": 8,
+    "PAY": 4
+  },
+  "insufficient_leave_one_out_groups": [
+    [
+      "TRANSPORT",
+      2
+    ],
+    [
+      "MEME",
+      2
+    ],
+    [
+      "SPACE",
+      3
+    ],
+    [
+      "DEFENSE",
+      2
+    ],
+    [
+      "CYBER",
+      2
+    ],
+    [
+      "OIL",
+      3
+    ],
+    [
+      "QUANTUM",
+      3
+    ]
+  ],
+  "insufficient_leave_one_out_tickers": [
+    "AAL",
+    "AMC",
+    "ASTS",
+    "BA",
+    "CSCO",
+    "CVX",
+    "GME",
+    "IONQ",
+    "LMT",
+    "OXY",
+    "PANW",
+    "QBTS",
+    "RGTI",
+    "RKLB",
+    "SPCX",
+    "UPS",
+    "XOM"
+  ],
+  "market_data_rows": 0,
+  "live_contract_verified": 0,
+  "market_scored": 0,
+  "scope": "repository metadata only; no quote/market collection"
+}
