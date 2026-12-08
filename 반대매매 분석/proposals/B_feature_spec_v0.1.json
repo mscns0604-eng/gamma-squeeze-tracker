@@ -1,0 +1,59 @@
+{
+  "model_id": "CT-B-quant-v0.1",
+  "status": "PROPOSED_NOT_VALIDATED",
+  "direction": {
+    "call": 1,
+    "put": -1
+  },
+  "score_range": [
+    0,
+    100
+  ],
+  "reversal": {
+    "formula": "50+sum(weight*x)/2; x in [-1,1]; weights sum 100",
+    "weights": {
+      "exhaustion": 25,
+      "structure": 25,
+      "flow": 20,
+      "relative": 20,
+      "context": 10
+    },
+    "features": {
+      "exhaustion": "clip(d*(newSignedER-oldSignedER),-1,1)",
+      "structure": "clip(d*(close-pivot)/atr5,-1,1)",
+      "flow": "clip(d*signedVolumeBalance,-1,1)",
+      "relative": "clip(d*residualChangeZ/2,-1,1)",
+      "context": "clip(d*(0.6*themeSignedER+0.4*marketSignedER),-1,1)"
+    },
+    "missing": "full score null if any missing; report observed contribution center (not official score), weighted coverage and worst/best bounds; missing not zero",
+    "thresholds": null,
+    "early_vs_confirm": "pre-register distinct score thresholds and timing, no automatic gate in user report"
+  },
+  "distortion": {
+    "formula": "100*(0.5*clip(-d*atrShock/2,0,1)+0.5*clip(-d*residualZ/2,0,1))",
+    "missing": "null if either missing"
+  },
+  "option": {
+    "budget_krw": [
+      60000,
+      400000
+    ],
+    "cost": "ask*actual_multiplier*integer_qty*FX+entry_cost_krw",
+    "exit_reserve_separate": true,
+    "score": null,
+    "reason": "no empirical mapping; report stress economics, liquidity, risk independently",
+    "stress": "mid+delta*dS+0.5*gamma*dS^2+theta*calendar_days+vega*dIV_percentage_points; floor zero; bid after spread stress; conditional model not forecast"
+  },
+  "conflict": {
+    "flag_only": true,
+    "retain_both": true,
+    "decision": "user"
+  },
+  "data_quality": {
+    "coverage_is_not_confidence": true,
+    "point_in_time_required": true,
+    "live_disabled": true
+  },
+  "reference_code": "../results/design/B/code/reference_model.js",
+  "test_results": "../results/design/B/synthetic_test_results.json"
+}
