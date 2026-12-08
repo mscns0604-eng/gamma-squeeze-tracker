@@ -1,0 +1,513 @@
+{
+  "task_id": "B-CLOSE-2026-12-09-R1",
+  "status": "REVIEW",
+  "role": "B",
+  "next_owner": [
+    "C",
+    "A"
+  ],
+  "baseline_sha": "51f66911758c2d7a25856a59b0d454f43c0593fc",
+  "prior_run": "161afb0ddebdbfa9d784881b00fd88a8de68e589",
+  "reference_session_et": "2026-12-08",
+  "regular_cutoff_utc": "2026-12-08T21:00:00Z",
+  "review_date_kst": "2026-12-09",
+  "review_as_of_kst": "2026-12-09T08:13:00+09:00",
+  "mode": "RETROSPECTIVE_EXPLORATORY",
+  "universe_count": 102,
+  "prior_review_count": 10,
+  "additional_count": 5,
+  "uniform_full_universe_numeric_scan": false,
+  "raw_saved": false,
+  "provider_api_calls": 0,
+  "official_scores": 0,
+  "actual_trades": 0,
+  "policy": {
+    "source": "SYSTEM_DIRECTION.md §11",
+    "initial_krw": 5000000,
+    "entry_min_preferred_krw": 60000,
+    "entry_max_krw": 400000,
+    "prior_600k_record": "SUPERSEDED_BY_CURRENT_MAIN; PRESERVE_HISTORY",
+    "below_60k": "separate exploration",
+    "risk_policy_frozen": false,
+    "live_disabled": true,
+    "independent_reversal_gamma": true
+  },
+  "public_disclosure": "coverage and qualitative hypotheses and public source URLs only; no price, derived market quantities, quote or score redistribution",
+  "primary_research": [
+    "RBLX",
+    "CSCO",
+    "GME",
+    "QBTS",
+    "RGTI"
+  ],
+  "secondary_research": [
+    "IBM",
+    "PANW",
+    "RKLB",
+    "LCID",
+    "ORCL"
+  ],
+  "rows": [
+    {
+      "ticker": "RBLX",
+      "cohort": "existing",
+      "gamma_hypothesis": "UP_CONTINUATION",
+      "change": "RAISE",
+      "reason": "현물 강세 연속, 종가 출처 복수 충돌하나 상승 방향 일치. 12/7 이상거래를 12/8로 소급 금지. 최신 근현가 bid/ask 미확보.",
+      "confirmation": "화요일 고가 재돌파와 새 OI 확인. 상승 추격·IV 비용, 장기 콜 매도 관측은 경쟁 증거.",
+      "sources": [
+        "https://markets.financialcontent.com/stocks/quote?Language=english%2F1000&Symbol=NY%3ARBLX",
+        "https://candlewise.app/stocks/top-gainers",
+        "https://apexvol.com/unusual-options-activity",
+        "https://optionsbell.com/unusual-options-activity/2026-12-08",
+        "https://www.yestradebots.com/unusualoption/unusual_options.html"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "PANW",
+      "cohort": "existing",
+      "gamma_hypothesis": "UP_RECOVERY",
+      "change": "RAISE",
+      "reason": "사이버보안 업종 반등 및 종가 강세. 업종 공통 요인이므로 감마 독립 기여 미측정; 계약비용 불명.",
+      "confirmation": "업종 대비 추가 강도 및 동일 계약 OI 검증; ATM/첫 OTM 40만원 이하 여부.",
+      "sources": [
+        "https://wiseview.ai/news/stock-market-close-2026-12-08",
+        "https://swingfolio.com/daily/us/2026-12-08/afternoon"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "GME",
+      "cohort": "existing",
+      "gamma_hypothesis": "POST_EARNINGS_TWO_SIDED",
+      "change": "RAISE",
+      "reason": "12/8 장후 분기 실적 발표, 영업이익 개선. 정규장 사전 흐름과 발표 후 정보 분리. 이전 옵션 호가는 재사용 금지.",
+      "confirmation": "12/9 새 호가/IV와 정규장 방향 확인. 실적 갭과 IV crush의 경제성 검증; 양방향 별도.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm",
+        "https://www.streetinsider.com/Business%2BWire/GameStop%2BDiscloses%2BThird%2BQuarter%2B2026%2BResults/27452022.html",
+        "https://optvana.com/tools/earnings/GME"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "QBTS",
+      "cohort": "existing",
+      "gamma_hypothesis": "UP_REACCUMULATION_UNCONFIRMED",
+      "change": "KEEP",
+      "reason": "양자 업종 장중 약세, 여러 가격 스냅샷 충돌. 전일 계약비용은 예산 가능성 참고일 뿐.",
+      "confirmation": "차주 및 당주 만기 OI 순증, 전일/화요일 고점 회복, 최신 호가 검증; 저점 이탈 풋 가설 별도.",
+      "sources": [
+        "https://longbridge.com/en/news/308096428",
+        "https://stockscan.io/stocks/QBTS/price-history",
+        "https://www.aries.com/us/en/stocks/QBTS/options"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "RGTI",
+      "cohort": "existing",
+      "gamma_hypothesis": "UP_REACCUMULATION_UNCONFIRMED",
+      "change": "KEEP",
+      "reason": "지정 관찰 유지. 양자 업종 장중 약세와 전일 촉매 경쟁 설명; 종가 시점 불명확.",
+      "confirmation": "동일 만기 신규 OI 및 실제 first OTM/ATM 확인. QBTS와 동일 테마 위험.",
+      "sources": [
+        "https://longbridge.com/en/news/308096428",
+        "https://stockscan.io/ko/stocks/RGTI/price-history",
+        "https://chartexchange.com/symbol/nasdaq-rgti/optionchain/?date=20261016"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "AMC",
+      "cohort": "existing",
+      "gamma_hypothesis": "REACCUMULATION_WEAK",
+      "change": "LOWER",
+      "reason": "약세 및 저가 옵션 비용 부담; 종가 값 출처 차이, 이전 저가 호가를 현재로 사용 금지.",
+      "confirmation": "새 거래량과 OI, 유효 호가, 수수료 비중 확인. 과도한 수량 금지.",
+      "sources": [
+        "https://stockscan.io/stocks/AMC/price-history",
+        "https://stockanalysis.com/stocks/amc/history/"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "COIN",
+      "cohort": "existing",
+      "gamma_hypothesis": "UP_CONTINUATION_WEAK",
+      "change": "LOWER",
+      "reason": "월요일 급등 뒤 둔화 관찰, BTC 동기화 필요. 전일 근현가 샘플 예산 초과; 화요일 비용 미확인.",
+      "confirmation": "BTC와 동일 cutoff 및 만기별 OI, 새 호가 비용; 고가 계약 무리 선택 금지.",
+      "sources": [
+        "https://stockscan.io/stocks/COIN/price-history",
+        "https://chartexchange.com/symbol/nasdaq-coin/optionchain/?date=20250912"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "ANT",
+      "cohort": "existing",
+      "gamma_hypothesis": "DIRECTION_UNCERTAIN",
+      "change": "KEEP",
+      "reason": "월요일 급락 후 화요일 장중 반등/하락 혼재, 정확한 종가 충돌과 짧은 이력.",
+      "confirmation": "상·하 가설 독립, 20/60일 warmup 부족 null; 동기화 가격 확인.",
+      "sources": [
+        "https://stockanalysis.com/stocks/ant/history/",
+        "https://stockscan.io/stocks/ANT/price-history"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "SNDK",
+      "cohort": "existing",
+      "gamma_hypothesis": "DOWN_CONTINUATION_OR_REVERSAL",
+      "change": "LOWER_UPSIDE",
+      "reason": "반도체 약세 지속, 전일 상방 가설 약화. 조정계약 확인 필수, 전일 근현가 예산 초과.",
+      "confirmation": "하방 점화와 반전 조건 독립 분석; 새 ATM 비용, OI와 IV 확인.",
+      "sources": [
+        "https://memorystock.org/stock/4",
+        "https://stockanalysis.com/stocks/sndk/statistics/",
+        "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "TSLA",
+      "cohort": "existing",
+      "gamma_hypothesis": "DOWN_CONTINUATION_WEAKENING",
+      "change": "KEEP",
+      "reason": "12/8 약세이나 장중 저점 회복. 월요일 급락 추격 위험; 비동기 출처의 종가 차이.",
+      "confirmation": "화요일 저점 재이탈 vs 반전, 독립 가설. 0DTE와 12/11 및 12/18 만기 구분.",
+      "sources": [
+        "https://finance.yahoo.com/quote/TSLA/history/?.tsrc=fin-srch&p=TSLA",
+        "https://portfolio-terminal.com/markets/stock-market-close"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "CSCO",
+      "cohort": "new",
+      "gamma_hypothesis": "UP_CONTINUATION",
+      "change": "ADD",
+      "reason": "사이버보안 동반 강세 및 15:33 ET 옵션 상대거래량·콜 비중 높음. 전체 옵션 거래량과 신규 OI/매수 주도 구분.",
+      "confirmation": "화요일 고점·상대강도 유지, 근현가 OI 변화 및 비용; 당일 스냅샷만으로 dealer sign 추정 금지.",
+      "sources": [
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport?chan=tog_research&data1=market-research&data2=research-1-0&pap_aid=theoptionsguide&pap_cid=11111111",
+        "https://stockotter.space/movers",
+        "https://www.alertachart.com/news/2026-12-08-large-us-stocks-rise-b42927"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "IBM",
+      "cohort": "new",
+      "gamma_hypothesis": "UP_REIGNITION",
+      "change": "ADD",
+      "reason": "강한 현물 반등 및 15:33 ET 옵션 활성. 이전 연구에도 포함된 이름, 이번 10개 대비 신규.",
+      "confirmation": "근월 OI 순증 및 실제 호가; 양자/소프트웨어 공통 요인, 고가 계약 주의.",
+      "sources": [
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport?chan=tog_research&data1=market-research&data2=research-1-0&pap_aid=theoptionsguide&pap_cid=11111111",
+        "https://stockotter.space/movers",
+        "https://www.alertachart.com/news/2026-12-08-large-us-stocks-rise-b42927"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "RKLB",
+      "cohort": "new",
+      "gamma_hypothesis": "UP_REBOUND",
+      "change": "ADD",
+      "reason": "공개 mover 및 주간 옵션 활성 표본, 서로 다른 가격 시점. 주간 콜 거래량만으로 방향 확정 금지.",
+      "confirmation": "12/11과 12/18 ATM/first OTM 호가 비교, 신규 OI 확인; 63콜처럼 먼 행사가 예산 우회 금지.",
+      "sources": [
+        "https://stockotter.space/movers",
+        "https://optionscout.ai/option-chain/rklb",
+        "https://finviz.com/stock?ov=chain_strike&s=63&t=RKLB&ty=oc"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "LCID",
+      "cohort": "new",
+      "gamma_hypothesis": "REVERSAL_OR_DOWN_RESEARCH",
+      "change": "ADD",
+      "reason": "전일 급락 후 15:33 ET 옵션 거래량 증가, 콜/풋 거의 균형, 높은 IV; 방향 불확실. 조정 LCID1 계약 별도.",
+      "confirmation": "근현가 표준 계약 deliverable 검증 및 반전/하방 독립 조건, 저가 프리미엄 수수료 비중.",
+      "sources": [
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport?chan=tog_research&data1=market-research&data2=research-1-0&pap_aid=theoptionsguide&pap_cid=11111111",
+        "https://chartexchange.com/symbol/nasdaq-lcid/optionchain/?adjustment=%2A&date=20261016",
+        "https://www.aries.com/us/en/stocks/LCID/options"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "ORCL",
+      "cohort": "new",
+      "gamma_hypothesis": "EVENT_TWO_SIDED",
+      "change": "ADD",
+      "reason": "옵션 프리미엄 활동과 높은 근월 IV 관측; 이벤트 프리미엄 과대 지불 주의. 명확한 방향 미확인.",
+      "confirmation": "회사 공식 실적 일정 확인 및 전후 IV/스프레드와 OI, 상·하 시나리오 독립.",
+      "sources": [
+        "https://squawkflow.com/options-flow",
+        "https://marketrebellion.com/news/mid-session-iv-report-december-8-2026"
+      ],
+      "formal_gamma": {
+        "P": null,
+        "I": null,
+        "G": null,
+        "H_time": null,
+        "T": null,
+        "R": null
+      },
+      "reversal": {
+        "score": null,
+        "status": "NOT_EVALUABLE",
+        "reason": "PIT_HISTORY_AND_PREREGISTRATION_MISSING"
+      },
+      "signal_conflict": "UNKNOWN_NOT_COMPUTED",
+      "contract_id": null,
+      "current_quote_verified": false,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    }
+  ]
+}
