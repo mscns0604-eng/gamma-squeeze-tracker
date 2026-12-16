@@ -1,0 +1,200 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "notMarketData": true,
+  "checks": [
+    {
+      "id": "Q01 PIT verified",
+      "status": "PASS"
+    },
+    {
+      "id": "Q02 percentile tie",
+      "status": "PASS"
+    },
+    {
+      "id": "Q03 warmup null",
+      "status": "PASS"
+    },
+    {
+      "id": "Q04 duplicate history null",
+      "status": "PASS"
+    },
+    {
+      "id": "Q05 7 cross section blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q06 cross section 20",
+      "status": "PASS"
+    },
+    {
+      "id": "Q07 ADV/RVOL denominator",
+      "status": "PASS"
+    },
+    {
+      "id": "Q08 4-day warmup blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q09 gross units",
+      "status": "PASS"
+    },
+    {
+      "id": "Q10 strike and DTE shares",
+      "status": "PASS"
+    },
+    {
+      "id": "Q11 multiplier actual",
+      "status": "PASS"
+    },
+    {
+      "id": "Q12 incomplete chain blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q13 unknown deliverable blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q14 duplicate contract blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q15 matched OI excludes new",
+      "status": "PASS"
+    },
+    {
+      "id": "Q16 adjustment mismatch blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q17 P I G combine",
+      "status": "PASS"
+    },
+    {
+      "id": "Q18 null no reweight",
+      "status": "PASS"
+    },
+    {
+      "id": "Q19 conditional hedge both signs",
+      "status": "PASS"
+    },
+    {
+      "id": "Q20 entry exit fees",
+      "status": "PASS"
+    },
+    {
+      "id": "Q21 5% risk cap prevents entry",
+      "status": "PASS"
+    },
+    {
+      "id": "Q22 10% risk cap permits one",
+      "status": "PASS"
+    },
+    {
+      "id": "Q23 cash reserve constraint",
+      "status": "PASS"
+    },
+    {
+      "id": "Q24 direction correct yet option loss fixture",
+      "status": "PASS"
+    },
+    {
+      "id": "Q25 expiry zero loss with cost",
+      "status": "PASS"
+    },
+    {
+      "id": "Q26 crossed quote blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q27 missing fee blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q28 no double spread cost",
+      "status": "PASS"
+    },
+    {
+      "id": "Q29 unsettled overlap blocked",
+      "status": "PASS"
+    },
+    {
+      "id": "Q30 drawdown stops new entry",
+      "status": "PASS"
+    },
+    {
+      "id": "Q31 live disabled",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 31,
+    "fail": 0
+  },
+  "fixture": {
+    "cutoff": "2026-12-04T21:00:00Z",
+    "contract": {
+      "ask": 1.9,
+      "bid": 1.8,
+      "multiplier": 100,
+      "feeEntry": 7.5,
+      "feeExit": 7.5,
+      "slipEntry": 0,
+      "slipExit": 0,
+      "fxEntry": 1500,
+      "fxExit": 1500,
+      "volume": 100,
+      "oi": 1000,
+      "roiDirectionalModel": 0.8,
+      "roiFlatModel": -0.3
+    },
+    "entry": {
+      "entry": 296250,
+      "reserve": 11250,
+      "maxLoss": 307500,
+      "spread": 0.05405405405405398,
+      "L": 63.96396396396401,
+      "U": 80,
+      "riskQuality": 70,
+      "T": 71.8873873873874,
+      "liquidityCandidate": true,
+      "officialTradeEligible": false
+    },
+    "quantities": [
+      {
+        "cap": 300000,
+        "risk5": 0,
+        "risk10": 1
+      },
+      {
+        "cap": 400000,
+        "risk5": 0,
+        "risk10": 1
+      },
+      {
+        "cap": 500000,
+        "risk5": 0,
+        "risk10": 1
+      }
+    ],
+    "exitBid1_5": {
+      "net": -82500,
+      "roi": -0.27848101265822783,
+      "proceeds": 213750
+    },
+    "exitBid0": {
+      "net": -307500,
+      "roi": -1.0379746835443038,
+      "proceeds": -11250
+    }
+  },
+  "limitations": [
+    "new helper checks only; not common T01-WT08 completion",
+    "no market P/I/G/T results",
+    "ledger closed equity drawdown only; intraday NAV and real settlement not validated",
+    "fixed one-contract fee per fixture; actual broker fee schedule unverified",
+    "PIT flag requires independent evidence",
+    "I1 near band prototype; compare exact frozen definition",
+    "no automatic order or acquisition"
+  ]
+}
