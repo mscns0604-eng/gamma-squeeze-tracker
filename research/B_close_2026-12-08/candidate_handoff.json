@@ -1,0 +1,255 @@
+{
+  "task_id": "B-CLOSE-2026-12-08-R1",
+  "owner": "B",
+  "next_owner": [
+    "C",
+    "A"
+  ],
+  "status": "REVIEW",
+  "base_sha": "f73389d776356f27957f8d78442e002f9fd8e461",
+  "prior_run": "9f7ff338dc3c33b9f1e69aa2f65ceab85edd35e1",
+  "reference_session_et": "2026-12-07",
+  "review_date_kst": "2026-12-08",
+  "mode": "RETROSPECTIVE_EXPLORATORY",
+  "policy": {
+    "user_direction_date_kst": "2026-12-08",
+    "initial_krw": 5000000,
+    "hard_entry_cap_krw": 600000,
+    "preferred_entry_range_krw": [
+      60000,
+      400000
+    ],
+    "above_preferred_exception_range_krw": [
+      400000,
+      600000
+    ],
+    "below_preferred": "separate sensitivity, not mandatory minimum",
+    "amount_definition": "total entry outlay incl fees and slippage; exit reserve and max loss separately checked",
+    "risk_limits": "not frozen; stricter constraint prevails",
+    "research_only": true,
+    "official_policy_frozen": false,
+    "legacy_300_400_500k_comparisons_preserved": true,
+    "live_disabled": true,
+    "share_baseline": "same starting capital, same timestamp/cash outlay long stock on bullish signals only; bearish cash baseline and hypothetical negative stock return separately, no short stock authorization",
+    "cost_fixture": {
+      "fx": 1500,
+      "fee_each_side_usd": 7.5,
+      "multiplier": 100,
+      "actual_verified": false
+    }
+  },
+  "selection": "retain prior 5 exactly; additional 5 chosen from original 102 using visible public mover, option and event evidence; not a complete 102 same-day comparable numerical rerun; no formal ranking",
+  "source_disclosure": "public links and original hypotheses only; no restricted market numeric inputs or outputs",
+  "raw_saved": false,
+  "provider_api_calls": 0,
+  "official_scores": 0,
+  "actual_trade_results": 0,
+  "rows": [
+    {
+      "ticker": "SNDK",
+      "cohort": "existing",
+      "hypothesis": "REASSESS_DOWN_OR_REBOUND",
+      "reason": "상방 지속 가설 약화; 반도체 급락과 주식분할/조정 계약을 분리. 근현가 콜/풋 샘플은 신규 상한 초과.",
+      "condition": "전일 고가 회복·섹터 상대강도·새 콜 OI 증가 또는 저점 이탈·풋 OI 증가. 과도한 외가격 우회 금지.",
+      "sources": [
+        "https://stockscan.io/stocks/SNDK/price-history",
+        "https://www.investing.com/equities/sandisk-corp-options"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "PANW",
+      "cohort": "existing",
+      "hypothesis": "REASSESS_BULLISH",
+      "reason": "상승분 일부 반납. 고가 현물과 계약비용 부담; 근현가 호가 미확인.",
+      "condition": "금요일 종가 회복과 신규 OI 동시 확인; 근현가 비용 초과 시 대기.",
+      "sources": [
+        "https://stockscan.io/stocks/PANW/price-history",
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "ANT",
+      "cohort": "existing",
+      "hypothesis": "REASSESS_BULLISH",
+      "reason": "신규 상장 상승 지속 가설 약화; 정규화 이력 부족, 급락 후 반전과 하락 가속 구분. 낮은 가격의 먼 외가격으로 예산 우회 금지.",
+      "condition": "금요일 종가 회복과 근월 OI 증가 또는 저점 이탈 시 풋 별도; 근현가 호가 확인.",
+      "sources": [
+        "https://stockscan.io/stocks/ANT/price-history",
+        "https://timsstocklists.com/Options/OptionsChain?expirationDate=12%2F11%2F2026&ticker=ANT"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "AMC",
+      "cohort": "existing",
+      "hypothesis": "WATCH_REACCUMULATION",
+      "reason": "종가 출처 충돌이나 모두 약세. 3.5콜 표본은 저가·넓은 스프레드·비용 부담으로 제외 가설. 실제 SI 공표시점 미확인.",
+      "condition": "근현가 3/3.5 또는 차주 만기 실제 호가, 신규 OI 및 가격 상단 회복; 비용 때문에 수량을 늘리지 않음.",
+      "sources": [
+        "https://marketchameleon.com/Overview/AMC/",
+        "https://ca.investing.com/equities/amc-entertat-hld-options"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "RBLX",
+      "cohort": "existing",
+      "hypothesis": "WATCH_BULLISH",
+      "reason": "기존 상방 가설 상대적으로 부합, BofA 업그레이드가 경쟁 설명. 주간 콜 샘플은 예산 내지만 spread 후보 기준 초과.",
+      "condition": "월요일 고가 재돌파 및 갭 유지, 신규 OI/가격 동시 확인; spread 완화 및 호가 동기화.",
+      "sources": [
+        "https://stockscan.io/stocks/RBLX/price-history",
+        "https://www.investing.com/equities/roblox-corp-options",
+        "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/63907849/this-roblox-analyst-turns-bullish-here-are-top-5-upgrades-for-monday-2"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "QBTS",
+      "cohort": "new",
+      "hypothesis": "WATCH_BULLISH_CONDITIONAL",
+      "reason": "양자주 회복, 옵션 이상활성 및 근현가 콜 샘플 비용 적합; 고IV와 신규 OI 불명.",
+      "condition": "월요일 범위 상단 돌파·근현가 OI 순증, 반증은 저점 이탈·동종업계 약세. 12/11 및 12/18 별도.",
+      "sources": [
+        "https://stockscan.io/stocks/QBTS/price-history",
+        "https://www.investing.com/equities/dpcm-capital-options",
+        "https://marketchameleon.com/Reports/UnusualOptionVolumeReport"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "RGTI",
+      "cohort": "new",
+      "hypothesis": "WATCH_BULLISH_CONDITIONAL",
+      "reason": "UK ProQure 계약 발표와 월요일 소폭 회복; 기존 지정 종목, 양자 공통 위험. 예시 11.5콜이 첫 OTM인지 미확인.",
+      "condition": "월요일 고점 회복 및 11달러 인근 실제 ATM/첫 OTM, 차주 만기 OI 비교; 시장 대비 강도 약화 시 보류.",
+      "sources": [
+        "https://stockscan.io/stocks/RGTI/price-history",
+        "https://www.investing.com/equities/rigetti-computing-inc-options",
+        "https://investors.rigetti.com/news-releases/news-release-details/rigetti-wins-uk-government-contract-deliver-full-stack-quantum"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "COIN",
+      "cohort": "new",
+      "hypothesis": "WATCH_BULLISH_CONDITIONAL",
+      "reason": "시장 역행 반등; BTC 반등과 옵션 가속 구분. 근현가 일부 콜은 예산 초과, 공급자 시점 차이.",
+      "condition": "BTC 동시 관측, 월요일 고점 회복, OI 순증과 실제 비용 확인; BTC 반전이나 고가 계약이면 대기.",
+      "sources": [
+        "https://stockscan.io/stocks/COIN/price-history",
+        "https://edison-dividends.com/articles/market-insights/sp500-market-close-2026-12-07/",
+        "https://public.com/stocks/coin/options-chain?expiration=2026-12-11"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "GME",
+      "cohort": "new",
+      "hypothesis": "WATCH_EVENT_TWO_SIDED",
+      "reason": "12/8 공식 실적 예정; 근월 콜/풋 모두 활성. 이벤트 전후 IV crush 및 갭 위험.",
+      "condition": "실적 이전/이후 별도, 방향 확인 후 신규 OI·호가·IV 재확인. 이벤트 발표 전 방향 단정 금지.",
+      "sources": [
+        "https://stockscan.io/stocks/GME/price-history",
+        "https://www.investing.com/equities/gamestop-corp-options",
+        "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    },
+    {
+      "ticker": "TSLA",
+      "cohort": "new",
+      "hypothesis": "WATCH_DOWN_OR_REVERSAL",
+      "reason": "SpaceX 합병 논의 종료로 급락, 옵션 활동 높으나 0DTE 거래를 차주 수급으로 간주하지 않음. 주가 고가/근현가 비용 불명.",
+      "condition": "월요일 저점 이탈·신규 풋 OI 또는 반등 상단 회복·콜 OI; 먼 OTM/0DTE 우회 금지.",
+      "sources": [
+        "https://stockscan.io/stocks/TSLA/price-history",
+        "https://stocknear.com/stocks/TSLA/options/contract-lookup?expiry=2026-12-11",
+        "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+      ],
+      "formal_P": null,
+      "formal_I": null,
+      "formal_G": null,
+      "formal_T": null,
+      "contract_id": null,
+      "observed_net_roi": null,
+      "broker_eligible": null,
+      "trade_status": "HOLD",
+      "dealer_sign": "UNKNOWN"
+    }
+  ]
+}
