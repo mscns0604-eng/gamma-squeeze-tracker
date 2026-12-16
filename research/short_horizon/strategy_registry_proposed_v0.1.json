@@ -1,0 +1,296 @@
+{
+  "schema_version": "strategy-research-registry-0.1",
+  "as_of_kst": "2026-12-16",
+  "phase": "PROPOSED_NOT_APPROVED",
+  "official_policy_changed": false,
+  "orders_enabled": false,
+  "live_collection_enabled": false,
+  "scheduled_jobs_enabled": false,
+  "repo_baseline_tree_sha": "c07e961b9415161ba6f807372b8bb37a78226a51",
+  "universe": {
+    "path": "universe.csv",
+    "version": "2026-12-04-mpop-v1",
+    "count": 102,
+    "broker": "Samsung Securities",
+    "underlyings_confirmed_not_contracts": true
+  },
+  "theme_mapping": {
+    "path": "반대매매 분석/theme_map_v0.1.csv",
+    "theme_count": 18,
+    "count": 102,
+    "version": "2026-12-04-mpop-v1"
+  },
+  "reference_policy": "SYSTEM_DIRECTION.md §11; weekly_option_protocol.md existing pilot protected",
+  "paper_budget": {
+    "currency": "KRW",
+    "initial_funds": 5000000,
+    "entry_cost_min": 60000,
+    "entry_cost_max": 400000,
+    "trade_count_forced": false,
+    "all_long_premium_risk": true,
+    "simulated_only": true,
+    "exposure_and_loss_limits": "UNAPPROVED",
+    "full_contract_cost_includes": [
+      "ask",
+      "multiplier",
+      "integer_contracts",
+      "FX",
+      "entry_fee",
+      "slippage"
+    ],
+    "exit_costs_separate": true
+  },
+  "analysis_pipeline": [
+    "market_regime_snapshot",
+    "theme_and_expectation_snapshot",
+    "strategy_signal_independent",
+    "contract_economics_and_broker_gate",
+    "paper_trade_strategy_separate",
+    "independent_review"
+  ],
+  "strategy_registry": [
+    {
+      "strategy_id": "S01",
+      "name_ko": "감마 가속 추종",
+      "priority": "PHASE_1_PROPOSED",
+      "signal_source": "gamma_squeeze_independent",
+      "direction": [
+        "CALL",
+        "PUT"
+      ],
+      "holding_sessions_hypothesis": [
+        0,
+        1,
+        2
+      ],
+      "expiry_policy_candidate": "actual_weekly_expiry_current_or_next; 1-2 DTE research only and 0 DTE separate",
+      "entry_hypothesis": "gamma/flow ignition + confirmed continuation; gamma causality unknown",
+      "contradictions": [
+        "unverified dealer position",
+        "wide spread",
+        "price reversal"
+      ],
+      "ledger": "S01_ONLY",
+      "validation": "same policy/cost/cutoff no-gamma baseline comparison"
+    },
+    {
+      "strategy_id": "S02",
+      "name_ko": "초단기 방향 추종",
+      "priority": "PHASE_1_PROPOSED",
+      "signal_source": "market_theme_stock_trend_independent",
+      "direction": [
+        "CALL",
+        "PUT"
+      ],
+      "holding_sessions_hypothesis": [
+        0,
+        1,
+        2
+      ],
+      "expiry_policy_candidate": "current weekly expiry only if actual contract acceptable, alternatives controlled experiment",
+      "entry_hypothesis": "index/theme/stock relative strength + price/volume continuation",
+      "contradictions": [
+        "trend exhaustion",
+        "event repricing",
+        "theta/IV/spread"
+      ],
+      "ledger": "S02_ONLY",
+      "validation": "direction-only vs market+theme vs contract gate"
+    },
+    {
+      "strategy_id": "S03",
+      "name_ko": "금요일 급등락 역추세",
+      "priority": "PHASE_1_PROPOSED",
+      "signal_source": "mean_reversion_CT_A_to_D_with_day_and_expiry_overlay",
+      "direction": [
+        "CALL_AFTER_DROP",
+        "PUT_AFTER_RISE"
+      ],
+      "holding_sessions_hypothesis": [
+        1,
+        2
+      ],
+      "expiry_policy_candidate": "next actual weekly expiry after Friday; holiday-adjusted",
+      "entry_hypothesis": "Friday extreme shock + exhaustion/reversal score; compare Friday entry vs Monday confirmation",
+      "contradictions": [
+        "weekend gap",
+        "continuation",
+        "earnings/news fundamental repricing"
+      ],
+      "ledger": "S03_ONLY",
+      "validation": "Friday vs Monday entry; stock/market/theme residual; cost adjusted"
+    },
+    {
+      "strategy_id": "S04",
+      "name_ko": "장중 급등락 반전",
+      "priority": "BACKLOG",
+      "signal_source": "intraday_mean_reversion",
+      "direction": [
+        "CALL",
+        "PUT"
+      ],
+      "holding_sessions_hypothesis": [
+        0
+      ],
+      "expiry_policy_candidate": "current/next weekly; 0DTE execution separate unapproved",
+      "entry_hypothesis": "exhaustion and intraday VWAP reversal",
+      "contradictions": [
+        "persistent momentum",
+        "spread widening"
+      ],
+      "ledger": "S04_ONLY",
+      "validation": "must secure timestamp-aligned intraday option quotes"
+    },
+    {
+      "strategy_id": "S05",
+      "name_ko": "이벤트 후 기대 차이",
+      "priority": "BACKLOG",
+      "signal_source": "event_expectation_repricing",
+      "direction": [
+        "CALL",
+        "PUT"
+      ],
+      "holding_sessions_hypothesis": [
+        0,
+        1,
+        2
+      ],
+      "expiry_policy_candidate": "current/next weekly subject to event risk",
+      "entry_hypothesis": "measured expectation/surprise and price reaction, never headline polarity alone",
+      "contradictions": [
+        "unknown pre-event consensus",
+        "priced-in event",
+        "IV crush"
+      ],
+      "ledger": "S05_ONLY",
+      "validation": "event causality/time-of-publication stratification"
+    }
+  ],
+  "shared_signal_axes": [
+    "market_regime",
+    "theme_regime",
+    "ticker_relative_strength",
+    "catalyst_and_prepricing",
+    "direction_consistency",
+    "volatility_normalized_move",
+    "exhaustion_reversal"
+  ],
+  "separation_guards": {
+    "strategy_signal_independent": true,
+    "no_signal_score_offsets": true,
+    "conflict_flag_only": true,
+    "contract_gate_outside_signal": true,
+    "missing_not_zero": true,
+    "direction_score_not_win_probability": true,
+    "pre_registered_policy_no_posthoc_optimization": true,
+    "protected_pilot_unchanged": true
+  },
+  "time_and_rights_fields": [
+    "cutoff_utc",
+    "cutoff_et",
+    "observed_at",
+    "available_at",
+    "retrieved_at",
+    "quote_asof",
+    "source",
+    "rights_status",
+    "market_calendar_version",
+    "model_version",
+    "policy_version"
+  ],
+  "contract_gate_fields": [
+    "broker_contract_verified",
+    "occ_contract_id",
+    "expiry_actual",
+    "strike",
+    "multiplier",
+    "bid",
+    "ask",
+    "quote_size",
+    "iv",
+    "delta",
+    "gamma",
+    "theta",
+    "vega",
+    "fx",
+    "fees",
+    "total_krw",
+    "validity_reason"
+  ],
+  "null_handling": "missing evidence => null/UNKNOWN/MISSING or BLOCKED, never invented historical quotes, probabilities or net PnL",
+  "candidate_capacity": {
+    "universe": 102,
+    "watch_max": 25,
+    "deep_max": 10,
+    "contract_focus_max": 3,
+    "no_trade_allowed": true,
+    "not_trade_quota": true
+  },
+  "evaluation": {
+    "separate_development_and_sealed_holdout": true,
+    "minimum_forward_paper_months": 1,
+    "base": "no_trade",
+    "benchmarks": [
+      "simple_price_trend",
+      "simple_price_reversal",
+      "market_only",
+      "market_plus_theme",
+      "market_theme_plus_expectation",
+      "same_contract_no_gamma"
+    ],
+    "metrics": [
+      "signal_coverage",
+      "direction_by_horizon",
+      "quote_eligibility",
+      "net_pnl_observed_ask_to_bid",
+      "total_capital_pnl",
+      "max_drawdown",
+      "tail_loss",
+      "full_premium_loss",
+      "missed_or_blocked",
+      "missingness"
+    ],
+    "backtest_status": "NOT_RUN",
+    "forward_paper_status": "NOT_STARTED"
+  },
+  "execution_safety": {
+    "max_requests_per_run_including_retry": 10,
+    "max_concurrent_requests": 1,
+    "timeout_seconds": 15,
+    "max_retries": 2,
+    "hard_deadline_seconds": 300,
+    "stop_on_errors": [
+      "401",
+      "403",
+      "429",
+      "rights_violation",
+      "schema_mismatch"
+    ],
+    "checkpoint_and_idempotency_required": true,
+    "no_jobs_activated": true
+  },
+  "ownership_proposed": {
+    "A": [
+      "SH-A01 architecture/schema",
+      "SH-A02 decision registry and policy pre-registration"
+    ],
+    "B": [
+      "SH-B01 102 symbol market/theme data coverage",
+      "SH-B02 S01-S03 signal baseline independent comparison"
+    ],
+    "C": [
+      "SH-C01 leak/rights/quote audit",
+      "SH-C02 independent red-team and policy safety"
+    ],
+    "user": [
+      "approve phase-1 scope",
+      "approve experiment time/0DTE segregation",
+      "approve B/C task start"
+    ]
+  },
+  "existing_tracks_preserved": [
+    "legacy gamma pilot and sealed evaluation",
+    "반대매매 분석 CT-A/B/C/D research",
+    "주요 후보군 옵션전략 historical draft"
+  ]
+}
